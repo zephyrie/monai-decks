@@ -1,0 +1,6 @@
+id: volume-b
+title: 'Transforms (volume framing): dividers and sources'
+pages: [VolB_DivWhy, VolB_DivPipeline, VolB_DivAugment, VolB_DivPatches, VolB_Sources]
+source: Written for the library
+layers: [course]
+minutes: 1.5

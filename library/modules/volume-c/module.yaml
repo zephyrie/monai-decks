@@ -1,0 +1,8 @@
+id: volume-c
+title: Data and training (volume framing)
+pages: [VolC_DivData, VolC_DivSplits, VolC_SplitFile, VolC_DivLoop, VolC_DivMetrics, VolC_Sources]
+source: Written for the library; the split example and sources draw on the MONAI Core course, weeks 4 and 5 (commit 9083afd)
+layers: [course]
+verified_against:
+  monai: 1.6.1
+minutes: 4.5

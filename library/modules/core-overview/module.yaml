@@ -1,0 +1,21 @@
+id: core-overview
+title: MONAI Core tour
+pages:
+- DividerCore
+- CorePrimitives
+- Transforms
+- DataCaching
+- Networks
+- LossesMetrics
+- Bundles
+- Auto3DSeg
+- Generative
+- Federated
+source: 1.0 workshop deck, v1.0.0 pages 18-27
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 13.0
+variants:
+- DividerCoreTour

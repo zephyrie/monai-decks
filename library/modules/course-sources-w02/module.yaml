@@ -1,0 +1,12 @@
+id: course-sources-w02
+title: 'Sources: Transforms I, preprocessing pipelines'
+pages:
+- W2_Sources
+source: MONAI Core course, week 2 (Transforms I, preprocessing pipelines), commit 9083afd
+layers:
+- course
+requires:
+- course-w02-support
+verified_against:
+  monai: 1.6.1
+minutes: 0.3

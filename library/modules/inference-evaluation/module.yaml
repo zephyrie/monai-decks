@@ -1,0 +1,50 @@
+id: inference-evaluation
+title: Sliding window, TTA, inversion, post-processing and metrics
+pages:
+- W7_Divider1
+- W7_PatchesVolume
+- W7_Tiling
+- W7_PredictWindows
+- W7_PredictSmall
+- W7_SweepTable
+- W7_Seams
+- W7_InfererCode
+- W7_InstanceNorm
+- W7_Divider2
+- W7_TtaPicture
+- W7_TtaCode
+- W7_PredictFlips
+- W7_TtaTable
+- W7_Spread
+- W7_Divider3
+- W7_TwoGrids
+- W7_PredictShapes
+- W7_Chain1
+- W7_Chain2
+- W7_Chain3
+- W7_InvertdReads
+- W7_InvertFigure
+- W7_SaveDefaults
+- W7_CheckFile
+- W7_Divider4
+- W7_ErrorsHaveShapes
+- W7_KlccGrid
+- W7_InPlace
+- W7_SmallObjects
+- W7_RealCounts
+- W7_Divider5
+- W7_MetricsTable
+- W7_Boundaries
+- W7_ToyMetrics
+- W7_SpacingPage
+- W7_Defaults
+- W7_PredictEmpty
+- W7_WorstCases
+source: MONAI Core course, week 7 sections 1-5 (pages 3-41), commit 9083afd
+layers:
+- course
+requires:
+- course-w07-support
+verified_against:
+  monai: 1.6.1
+minutes: 54.6

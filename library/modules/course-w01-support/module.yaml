@@ -1,0 +1,10 @@
+id: course-w01-support
+title: Course week 1 shared helpers
+pages: []
+source: MONAI Core course, week 1 (Medical imaging data and MONAI foundations), commit 9083afd
+layers:
+- course
+support: true
+verified_against:
+  monai: 1.6.1
+minutes: 0.0

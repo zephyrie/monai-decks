@@ -1,0 +1,14 @@
+id: agent-volume
+title: Working with coding agents (volume framing and pages)
+pages: [AgentDivReview, AgentDivPrompts, VolF_PromptCard, VolF_PromptBlanks, VolF_AgentsMd, VolF_DivDirect, VolF_OnePassTask,
+  VolF_DivSpec, VolF_DivAudit, AgentDivVerifiers, VolF_DivEvidence, VolF_Handover, VolF_Sources, PromptStages,
+  AgentDivInstructions]
+source: >-
+  Written for the library. Spleen card values from the MONAI tutorial 3d_segmentation/spleen_segmentation_3d and
+  huggingface.co/MONAI/spleen_ct_segmentation configs/train.json; AGENTS.md support from agents.md and
+  code.claude.com/docs/en/memory (both read 2026-12-10); the MedNIST task and prompt stages from the MONAI Core course
+  (lessons/05_classification_2d, docs/teaching-model.md, commit 9083afd).
+layers: [course]
+minutes: 16.0
+verified_against:
+  monai: 1.6.1

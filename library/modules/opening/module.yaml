@@ -1,0 +1,11 @@
+id: opening
+title: Opening
+pages:
+- Cover
+- Agenda
+source: 1.0 workshop deck, v1.0.0 pages 1-2
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 1.0

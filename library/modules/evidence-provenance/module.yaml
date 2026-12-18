@@ -1,0 +1,17 @@
+id: evidence-provenance
+title: Evidence, data cards and provenance
+pages:
+- W10_Divider3
+- W10_Evidence
+- W10_Verifier
+- W10_DataCard
+- W10_Trailers
+- W10_Honest
+source: MONAI Core course, week 10 section 3 (pages 24-29), commit 9083afd
+layers:
+- course
+requires:
+- course-w10-support
+verified_against:
+  monai: 1.6.1
+minutes: 9.6

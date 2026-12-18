@@ -1,0 +1,8 @@
+id: volume-e
+title: Bundles and reporting (volume framing)
+pages: [VolE_DivBundle, VolE_DivEngine, VolE_TrainerConfig, VolE_Defaults, VolE_DivZoo, VolE_DivReport, VolE_Sources]
+source: Written for the library; VolE_TrainerConfig and VolE_Defaults read the spleen_ct_segmentation bundle's train.json (0.6.1) against MONAI 1.6.1; VolE_Sources lists the sources for the whole volume
+layers: [course]
+verified_against:
+  monai: 1.6.1
+minutes: 7.5

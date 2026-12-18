@@ -1,0 +1,48 @@
+id: segmentation-3d
+title: '3D segmentation: architectures, Dice losses, GPU memory'
+pages:
+- W6_Divider1
+- W6_OneAnswerPerVoxel
+- W6_PredictOneHot
+- W6_EncoderDecoder
+- W6_HooksCode
+- W6_ImbalancePage
+- W6_Divider2
+- W6_FourNets
+- W6_UNetCards
+- W6_ResSwinCards
+- W6_AtAGlance
+- W6_PredictSizes
+- W6_Divider3
+- W6_DicePicture
+- W6_SoftDice
+- W6_LossFamily
+- W6_ThreeArgs
+- W6_KnownAnswers
+- W6_PredictBackground
+- W6_Divider4
+- W6_WholeCT
+- W6_MemoryParts
+- W6_SpleenPatch
+- W6_AmpTable
+- W6_PredictMemory
+- W6_MemoryChart
+- W6_OomCode
+- W6_Divider5
+- W6_Recipe
+- W6_SplitPage
+- W6_PredictInitLoss
+- W6_Walk1
+- W6_Walk2
+- W6_Walk3
+- W6_CurvesPage
+- W6_PredictionPage
+- W6_SavePage
+source: MONAI Core course, week 6 sections 1-5 (pages 3-39), commit 9083afd
+layers:
+- course
+requires:
+- course-w06-support
+verified_against:
+  monai: 1.6.1
+minutes: 51.8

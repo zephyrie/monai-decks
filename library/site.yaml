@@ -1,0 +1,11 @@
+# Site-wide settings for the generated decks and the website (tools/assemble.py, tools/build_site.py).
+title: MONAI Decks
+# Where the site is published. Speaker notes link to the presenter guide and the customizing page here, so the links
+# work in a downloaded PPTX.
+site_url: https://zephyrie.com/monai-decks/
+guide_path: presenting/
+customize_path: customizing/
+# Plain-text handouts (docs/handouts/, made by tools/handouts.py), linked from decks whose recipe has `handouts:`.
+handouts_path: handouts/
+# Links from the website's pages to files in the repository (README.md, AGENTS.md) point here.
+repo_url: https://github.com/zephyrie/monai-decks

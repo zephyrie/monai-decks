@@ -1,0 +1,970 @@
+{
+  "caveat": "The Medical Segmentation Decathlon is listed in NV-Segment-CT's data_license.txt (training data), so these are training-distribution numbers for an illustration, not held-out accuracy.",
+  "data_license_txt": "Third Party Licenses\n-----------------------------------------------------------------------\n\n/*********************************************************************/\ni. Medical Segmentation Decathlon\n   http://medicaldecathlon.com/",
+  "model": "huggingface.co/nvidia/NV-Segment-CT @ afb51518689f71e6abb367ee6301b2cd0225c66a",
+  "metric_notes": "spleen = NV-Segment-CT label 3 vs MSD labelsTr (label 1) on the native CT grid; HD95 = max of the two directed 95th-percentile surface distances (MONAI convention); ASSD = average symmetric surface distance",
+  "spleen": [
+    {
+      "case": "spleen_53",
+      "dice": 0.9439,
+      "hd95_mm": 2.64,
+      "assd_mm": 0.52,
+      "pred_ml": 134.0,
+      "ref_ml": 121.3,
+      "spacing_mm": [
+        0.836,
+        0.836,
+        3.0
+      ],
+      "shape": [
+        512,
+        512,
+        156
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_2",
+      "dice": 0.9641,
+      "hd95_mm": 1.64,
+      "assd_mm": 0.32,
+      "pred_ml": 311.8,
+      "ref_ml": 305.4,
+      "spacing_mm": [
+        0.795,
+        0.795,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        90
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_3",
+      "dice": 0.9512,
+      "hd95_mm": 2.95,
+      "assd_mm": 0.46,
+      "pred_ml": 164.0,
+      "ref_ml": 158.1,
+      "spacing_mm": [
+        0.738,
+        0.738,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        40
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_6",
+      "dice": 0.9589,
+      "hd95_mm": 2.06,
+      "assd_mm": 0.66,
+      "pred_ml": 219.3,
+      "ref_ml": 209.5,
+      "spacing_mm": [
+        0.92,
+        0.92,
+        1.6
+      ],
+      "shape": [
+        512,
+        512,
+        135
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_8",
+      "dice": 0.9659,
+      "hd95_mm": 1.76,
+      "assd_mm": 0.33,
+      "pred_ml": 512.9,
+      "ref_ml": 501.5,
+      "spacing_mm": [
+        0.785,
+        0.785,
+        7.5
+      ],
+      "shape": [
+        512,
+        512,
+        31
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_9",
+      "dice": 0.9676,
+      "hd95_mm": 1.49,
+      "assd_mm": 0.28,
+      "pred_ml": 274.5,
+      "ref_ml": 269.1,
+      "spacing_mm": [
+        0.744,
+        0.744,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        41
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_10",
+      "dice": 0.9624,
+      "hd95_mm": 1.95,
+      "assd_mm": 0.33,
+      "pred_ml": 261.0,
+      "ref_ml": 253.1,
+      "spacing_mm": [
+        0.977,
+        0.977,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        55
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_12",
+      "dice": 0.9723,
+      "hd95_mm": 1.69,
+      "assd_mm": 0.59,
+      "pred_ml": 455.7,
+      "ref_ml": 458.4,
+      "spacing_mm": [
+        0.754,
+        0.754,
+        1.5
+      ],
+      "shape": [
+        512,
+        512,
+        168
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_13",
+      "dice": 0.9686,
+      "hd95_mm": 2.1,
+      "assd_mm": 0.44,
+      "pred_ml": 284.7,
+      "ref_ml": 280.8,
+      "spacing_mm": [
+        0.742,
+        0.742,
+        2.5
+      ],
+      "shape": [
+        512,
+        512,
+        77
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_14",
+      "dice": 0.9667,
+      "hd95_mm": 1.9,
+      "assd_mm": 0.34,
+      "pred_ml": 459.9,
+      "ref_ml": 450.2,
+      "spacing_mm": [
+        0.852,
+        0.852,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        54
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_16",
+      "dice": 0.9529,
+      "hd95_mm": 1.77,
+      "assd_mm": 0.27,
+      "pred_ml": 207.4,
+      "ref_ml": 201.4,
+      "spacing_mm": [
+        0.793,
+        0.793,
+        8.0
+      ],
+      "shape": [
+        512,
+        512,
+        61
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_17",
+      "dice": 0.958,
+      "hd95_mm": 1.73,
+      "assd_mm": 0.42,
+      "pred_ml": 92.4,
+      "ref_ml": 90.7,
+      "spacing_mm": [
+        0.613,
+        0.613,
+        2.5
+      ],
+      "shape": [
+        512,
+        512,
+        95
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_18",
+      "dice": 0.9561,
+      "hd95_mm": 2.16,
+      "assd_mm": 0.75,
+      "pred_ml": 228.7,
+      "ref_ml": 221.1,
+      "spacing_mm": [
+        0.967,
+        0.967,
+        1.5
+      ],
+      "shape": [
+        512,
+        512,
+        164
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_19",
+      "dice": 0.966,
+      "hd95_mm": 1.59,
+      "assd_mm": 0.31,
+      "pred_ml": 319.9,
+      "ref_ml": 307.5,
+      "spacing_mm": [
+        0.797,
+        0.797,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        51
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_20",
+      "dice": 0.9489,
+      "hd95_mm": 2.64,
+      "assd_mm": 1.02,
+      "pred_ml": 291.9,
+      "ref_ml": 289.5,
+      "spacing_mm": [
+        0.934,
+        0.934,
+        1.5
+      ],
+      "shape": [
+        512,
+        512,
+        168
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_21",
+      "dice": 0.9577,
+      "hd95_mm": 1.62,
+      "assd_mm": 0.5,
+      "pred_ml": 129.8,
+      "ref_ml": 133.3,
+      "spacing_mm": [
+        0.727,
+        0.727,
+        2.5
+      ],
+      "shape": [
+        512,
+        512,
+        89
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_22",
+      "dice": 0.966,
+      "hd95_mm": 1.94,
+      "assd_mm": 0.68,
+      "pred_ml": 282.7,
+      "ref_ml": 274.4,
+      "spacing_mm": [
+        0.969,
+        0.969,
+        1.5
+      ],
+      "shape": [
+        512,
+        512,
+        148
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_24",
+      "dice": 0.936,
+      "hd95_mm": 1.64,
+      "assd_mm": 0.32,
+      "pred_ml": 60.4,
+      "ref_ml": 55.8,
+      "spacing_mm": [
+        0.734,
+        0.734,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        94
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_25",
+      "dice": 0.9616,
+      "hd95_mm": 2.16,
+      "assd_mm": 0.42,
+      "pred_ml": 105.8,
+      "ref_ml": 105.1,
+      "spacing_mm": [
+        0.719,
+        0.719,
+        2.5
+      ],
+      "shape": [
+        512,
+        512,
+        87
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_26",
+      "dice": 0.9699,
+      "hd95_mm": 1.37,
+      "assd_mm": 0.2,
+      "pred_ml": 211.4,
+      "ref_ml": 206.4,
+      "spacing_mm": [
+        0.684,
+        0.684,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        65
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_27",
+      "dice": 0.9621,
+      "hd95_mm": 1.54,
+      "assd_mm": 0.31,
+      "pred_ml": 155.1,
+      "ref_ml": 152.1,
+      "spacing_mm": [
+        0.77,
+        0.77,
+        4.0
+      ],
+      "shape": [
+        512,
+        512,
+        119
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_28",
+      "dice": 0.957,
+      "hd95_mm": 2.1,
+      "assd_mm": 0.39,
+      "pred_ml": 163.6,
+      "ref_ml": 161.0,
+      "spacing_mm": [
+        0.938,
+        0.938,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        44
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_29",
+      "dice": 0.9568,
+      "hd95_mm": 1.72,
+      "assd_mm": 0.39,
+      "pred_ml": 196.2,
+      "ref_ml": 183.2,
+      "spacing_mm": [
+        0.859,
+        0.859,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        103
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_31",
+      "dice": 0.968,
+      "hd95_mm": 1.66,
+      "assd_mm": 0.37,
+      "pred_ml": 363.9,
+      "ref_ml": 357.3,
+      "spacing_mm": [
+        0.74,
+        0.74,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        56
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_32",
+      "dice": 0.9599,
+      "hd95_mm": 1.8,
+      "assd_mm": 0.37,
+      "pred_ml": 338.5,
+      "ref_ml": 336.8,
+      "spacing_mm": [
+        0.902,
+        0.902,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        104
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_33",
+      "dice": 0.972,
+      "hd95_mm": 1.85,
+      "assd_mm": 0.32,
+      "pred_ml": 408.9,
+      "ref_ml": 410.7,
+      "spacing_mm": [
+        0.924,
+        0.924,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        83
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_38",
+      "dice": 0.9422,
+      "hd95_mm": 2.51,
+      "assd_mm": 0.42,
+      "pred_ml": 118.2,
+      "ref_ml": 107.1,
+      "spacing_mm": [
+        0.889,
+        0.889,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        100
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_40",
+      "dice": 0.9624,
+      "hd95_mm": 1.5,
+      "assd_mm": 0.29,
+      "pred_ml": 174.1,
+      "ref_ml": 169.2,
+      "spacing_mm": [
+        0.75,
+        0.75,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        93
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_41",
+      "dice": 0.9539,
+      "hd95_mm": 2.03,
+      "assd_mm": 0.4,
+      "pred_ml": 196.3,
+      "ref_ml": 189.7,
+      "spacing_mm": [
+        0.906,
+        0.906,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        94
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_44",
+      "dice": 0.9159,
+      "hd95_mm": 4.36,
+      "assd_mm": 0.66,
+      "pred_ml": 123.0,
+      "ref_ml": 118.9,
+      "spacing_mm": [
+        0.871,
+        0.871,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        92
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_45",
+      "dice": 0.9363,
+      "hd95_mm": 2.88,
+      "assd_mm": 0.81,
+      "pred_ml": 196.3,
+      "ref_ml": 205.7,
+      "spacing_mm": [
+        0.961,
+        0.961,
+        4.0
+      ],
+      "shape": [
+        512,
+        512,
+        112
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_46",
+      "dice": 0.9534,
+      "hd95_mm": 1.9,
+      "assd_mm": 0.43,
+      "pred_ml": 186.5,
+      "ref_ml": 180.9,
+      "spacing_mm": [
+        0.633,
+        0.633,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        99
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_47",
+      "dice": 0.9647,
+      "hd95_mm": 2.36,
+      "assd_mm": 0.44,
+      "pred_ml": 422.6,
+      "ref_ml": 425.9,
+      "spacing_mm": [
+        0.785,
+        0.785,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        88
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_49",
+      "dice": 0.9637,
+      "hd95_mm": 1.91,
+      "assd_mm": 0.43,
+      "pred_ml": 314.9,
+      "ref_ml": 304.2,
+      "spacing_mm": [
+        0.854,
+        0.854,
+        4.0
+      ],
+      "shape": [
+        512,
+        512,
+        61
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_52",
+      "dice": 0.9548,
+      "hd95_mm": 2.28,
+      "assd_mm": 0.52,
+      "pred_ml": 199.6,
+      "ref_ml": 183.9,
+      "spacing_mm": [
+        0.805,
+        0.805,
+        4.0
+      ],
+      "shape": [
+        512,
+        512,
+        112
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_56",
+      "dice": 0.9406,
+      "hd95_mm": 7.0,
+      "assd_mm": 0.45,
+      "pred_ml": 81.6,
+      "ref_ml": 78.1,
+      "spacing_mm": [
+        0.699,
+        0.699,
+        7.0
+      ],
+      "shape": [
+        512,
+        512,
+        33
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_59",
+      "dice": 0.9609,
+      "hd95_mm": 2.13,
+      "assd_mm": 0.5,
+      "pred_ml": 434.7,
+      "ref_ml": 426.6,
+      "spacing_mm": [
+        0.951,
+        0.951,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        50
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_60",
+      "dice": 0.966,
+      "hd95_mm": 1.59,
+      "assd_mm": 0.28,
+      "pred_ml": 303.3,
+      "ref_ml": 299.8,
+      "spacing_mm": [
+        0.793,
+        0.793,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        97
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_61",
+      "dice": 0.9542,
+      "hd95_mm": 1.73,
+      "assd_mm": 0.33,
+      "pred_ml": 169.1,
+      "ref_ml": 163.3,
+      "spacing_mm": [
+        0.773,
+        0.773,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        101
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_62",
+      "dice": 0.9619,
+      "hd95_mm": 1.51,
+      "assd_mm": 0.32,
+      "pred_ml": 278.2,
+      "ref_ml": 275.9,
+      "spacing_mm": [
+        0.676,
+        0.676,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        80
+      ],
+      "ref_resampled": false
+    },
+    {
+      "case": "spleen_63",
+      "dice": 0.9663,
+      "hd95_mm": 1.5,
+      "assd_mm": 0.34,
+      "pred_ml": 364.2,
+      "ref_ml": 356.6,
+      "spacing_mm": [
+        0.752,
+        0.752,
+        5.0
+      ],
+      "shape": [
+        512,
+        512,
+        60
+      ],
+      "ref_resampled": false
+    }
+  ],
+  "spleen_summary": {
+    "n": 41,
+    "dice_mean": 0.9577,
+    "dice_median": 0.9609,
+    "dice_min": 0.9159
+  },
+  "case": "spleen_53",
+  "organs": {
+    "volumes": [
+      {
+        "ids": [
+          1
+        ],
+        "name": "liver",
+        "ml": 1475.7,
+        "typical_adult_ml": [
+          1000,
+          2000
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          3
+        ],
+        "name": "spleen",
+        "ml": 134.0,
+        "typical_adult_ml": [
+          100,
+          300
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          5
+        ],
+        "name": "right kidney",
+        "ml": 158.0,
+        "typical_adult_ml": [
+          100,
+          250
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          14
+        ],
+        "name": "left kidney",
+        "ml": 192.8,
+        "typical_adult_ml": [
+          100,
+          250
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          4
+        ],
+        "name": "pancreas",
+        "ml": 91.8,
+        "typical_adult_ml": [
+          50,
+          100
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          12
+        ],
+        "name": "stomach",
+        "ml": 377.1,
+        "typical_adult_ml": null,
+        "within_typical": null
+      },
+      {
+        "ids": [
+          10
+        ],
+        "name": "gallbladder",
+        "ml": 45.7,
+        "typical_adult_ml": [
+          15,
+          60
+        ],
+        "within_typical": true
+      },
+      {
+        "ids": [
+          6
+        ],
+        "name": "aorta",
+        "ml": 212.1,
+        "typical_adult_ml": null,
+        "within_typical": null
+      },
+      {
+        "ids": [
+          7
+        ],
+        "name": "inferior vena cava",
+        "ml": 82.8,
+        "typical_adult_ml": null,
+        "within_typical": null
+      },
+      {
+        "ids": [
+          15
+        ],
+        "name": "urinary bladder",
+        "ml": 182.9,
+        "typical_adult_ml": null,
+        "within_typical": null
+      }
+    ],
+    "vessel_calibre": {
+      "L1": {
+        "axial_k": 99,
+        "aorta_mm": 23.5,
+        "ivc_mm": 23.1
+      },
+      "L3": {
+        "axial_k": 77,
+        "aorta_mm": 18.6,
+        "ivc_mm": 19.4
+      }
+    },
+    "left_right_labels": {
+      "n_ok": 50,
+      "n": 50,
+      "failures": []
+    },
+    "anatomy_side_checks": [
+      {
+        "check": "liver lies to the patient's right of the spleen",
+        "ok": true
+      },
+      {
+        "check": "label 5 'right kidney' lies right of label 14 'left kidney'",
+        "ok": true
+      },
+      {
+        "check": "right kidney is on the liver side (right of the spleen)",
+        "ok": true
+      },
+      {
+        "check": "IVC lies right of the aorta",
+        "ok": true
+      }
+    ]
+  },
+  "label_dictionary": {
+    "source": "metadata.json network_data_format.outputs.pred.channel_def",
+    "n_ids": 133,
+    "n_ids_model_card": 133,
+    "mismatches_vs_model_card": {},
+    "key_ids": {
+      "1": "liver",
+      "3": "spleen",
+      "4": "pancreas",
+      "5": "right kidney",
+      "6": "aorta",
+      "7": "inferior vena cava",
+      "8": "right adrenal gland",
+      "9": "left adrenal gland",
+      "10": "gallbladder",
+      "12": "stomach",
+      "14": "left kidney",
+      "15": "bladder",
+      "17": "portal vein and splenic vein",
+      "58": "left iliac artery",
+      "59": "right iliac artery",
+      "60": "left iliac vena",
+      "61": "right iliac vena"
+    }
+  },
+  "orientation": {
+    "nifti_axcodes": "RAS",
+    "display": "radiological: patient right on image left (axial/coronal), head up (coronal/sagittal)"
+  }
+}

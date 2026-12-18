@@ -1,0 +1,344 @@
+{
+ "spacing_counts": {
+  "0.625 x 0.625 x 3.6 mm": 23,
+  "0.6 x 0.6 x 4 mm": 5,
+  "0.75 x 0.75 x 4 mm": 2,
+  "0.75 x 0.75 x 3 mm": 1,
+  "0.604 x 0.604 x 4 mm": 1
+ },
+ "inventory": {
+  "cases": 32,
+  "slices_min": 11,
+  "slices_max": 24,
+  "inplane_sizes": [
+   256,
+   320,
+   384
+  ],
+  "pz_ml_median": 15.2,
+  "tz_ml_median": 48.0,
+  "empty_tz": [
+   {
+    "case": "prostate_18",
+    "pz_ml": 101.6
+   },
+   {
+    "case": "prostate_32",
+    "pz_ml": 36.1
+   }
+  ],
+  "heart_twins": {
+   "cases": [
+    "la_005",
+    "la_026"
+   ],
+   "identical_image": true,
+   "label_dice": 0.927
+  }
+ },
+ "reference": {
+  "profile": "gpu-8gb",
+  "target_spacing": [
+   0.625,
+   0.625,
+   3.6
+  ],
+  "patch": [
+   128,
+   128,
+   16
+  ],
+  "epochs": 100,
+  "best_epoch": 70,
+  "train_cases": 22,
+  "minutes": 1.49,
+  "peak_gb": 1.89,
+  "median": {
+   "PZ": {
+    "dice": 0.568,
+    "hd95_mm": 76.05,
+    "nsd": 0.592
+   },
+   "TZ": {
+    "dice": 0.864,
+    "hd95_mm": 4.767,
+    "nsd": 0.687
+   }
+  },
+  "nan_rows": 0,
+  "test_cases": [
+   "prostate_00",
+   "prostate_04",
+   "prostate_20",
+   "prostate_25",
+   "prostate_35"
+  ],
+  "worst": {
+   "case": "prostate_00",
+   "label": 1,
+   "dice": 0.533,
+   "hd95_mm": 84.9,
+   "far_slice": 4,
+   "far_voxels": 3580,
+   "far_voxels_on_slice": 1032
+  },
+  "commits": [
+   {
+    "hash": "6a959ea",
+    "message": "Add data inventory, split and data card",
+    "ai_use": "Claude Code (Claude Opus 5.5): wrote the course's reference solution"
+   },
+   {
+    "hash": "2ed6c52",
+    "message": "Add SPEC.md before any training code",
+    "ai_use": "Claude Code (Claude Opus 5.5): wrote the course's reference solution"
+   },
+   {
+    "hash": "bf6e092",
+    "message": "Add baseline training run",
+    "ai_use": "Claude Code (Claude Opus 5.5): wrote the course's reference solution"
+   },
+   {
+    "hash": "57dd9e2",
+    "message": "Add test predictions, results and worst cases",
+    "ai_use": "Claude Code (Claude Opus 5.5): wrote the course's reference solution"
+   },
+   {
+    "hash": "855d615",
+    "message": "Add prompt and provenance logs, findings and limitations",
+    "ai_use": "Claude Code (Claude Opus 5.5): wrote the course's reference solution"
+   }
+  ]
+ },
+ "demo_commits": [
+  {
+   "hash": "51c9d57",
+   "message": "Add training script",
+   "ai_use": "ExampleAgent (example-model): drafted train.py"
+  },
+  {
+   "hash": "df8edd2",
+   "message": "Add SPEC.md",
+   "ai_use": "none"
+  },
+  {
+   "hash": "cccab1b",
+   "message": "Fix label interpolation"
+  }
+ ],
+ "audits": {
+  "prostate_00 as loaded": [
+   "Audit: prostate_00 as loaded",
+   "  PASS  channels                  2 channels, expected 2",
+   "  PASS  orientation               got RAS, expected RAS",
+   "  PASS  image/label on same grid  shapes (320, 320, 15) vs (320, 320, 15); affines match",
+   "  PASS  label values              values [0, 1, 2] within allowed [0, 1, 2]",
+   "  4/4 checks passed"
+  ],
+  "an unfilled SPEC.md template": [
+   "Audit: an unfilled SPEC.md template",
+   "  PASS  SPEC.md exists             SPEC.md",
+   "  PASS  SPEC.md has every heading  7 headings",
+   "  FAIL  SPEC.md filled in          Problem: under 5 words; Data and split: under 5 words;",
+   "                                   Outputs: under 5 words",
+   "  2/3 checks passed"
+  ],
+  "prostate_37, Spacingd on both keys: origins 0.61 mm apart": [
+   "Audit: prostate_37, Spacingd on both keys: origins 0.61 mm apart",
+   "  FAIL  image/label on same grid  shapes (307, 307, 17) vs (307, 307, 17); affines differ",
+   "  PASS  label values              values [0, 1, 2] within allowed [0, 1, 2]",
+   "  1/2 checks passed"
+  ],
+  "prostate_37, Spacingd on the image, then ResampleToMatchd: origins 0.00 mm apart": [
+   "Audit: prostate_37, Spacingd on the image, then ResampleToMatchd: origins 0.00 mm apart",
+   "  PASS  image/label on same grid  shapes (307, 307, 17) vs (307, 307, 17); affines match",
+   "  PASS  label values              values [0, 1, 2] within allowed [0, 1, 2]",
+   "  2/2 checks passed"
+  ],
+  "verifier on the reference label": [
+   "Audit: verifier on the reference label",
+   "  PASS  image/label on same grid  shapes (320, 320, 15) vs (320, 320, 15); affines match",
+   "  PASS  label values              values [0, 1, 2] within allowed [0, 1, 2]",
+   "  PASS  stored as integers        dtype on disk: uint8",
+   "  3/3 checks passed"
+  ],
+  "verifier on a resampled float copy": [
+   "Audit: verifier on a resampled float copy",
+   "  FAIL  image/label on same grid  shapes (320, 320, 15) vs (192, 192, 20); affines differ",
+   "  PASS  label values              values [0, 1, 2] within allowed [0, 1, 2]",
+   "  FAIL  stored as integers        dtype on disk: float32",
+   "  1/3 checks passed"
+  ],
+  "the demonstration history": [
+   "Audit: the demonstration history",
+   "  PASS  commits                               3 (at least 1)",
+   "  FAIL  AI-use line on every commit           missing on ['d440be1']: add a line 'AI-use: ...'",
+   "                                              to each message",
+   "  PASS  AI use as: tool (model): what it did  1 commit(s) used AI",
+   "  FAIL  SPEC.md complete before training      SPEC.md complete in commit 1, first training file",
+   "                                              'train.py' in commit 0 (0 = oldest; runs/, models/",
+   "                                              and *train* files count)",
+   "  2/4 checks passed"
+  ],
+  "Exercise 1 \u00b7 inventory, split and data card": [
+   "Audit: Exercise 1 \u00b7 inventory, split and data card",
+   "  PASS  every case: channels                  32 cases",
+   "  PASS  every case: orientation               32 cases",
+   "  PASS  every case: image/label on same grid  32 cases",
+   "  PASS  every case: label values              32 cases",
+   "  PASS  inventory columns                     case, channels, shape, spacing, orientation, ml_1,",
+   "                                              ml_2",
+   "  PASS  one row per labelled case             32 rows, 32 cases",
+   "  PASS  spacing matches the files (mm)        every case",
+   "  PASS  label volumes match the files (mL)    every case and class",
+   "  PASS  no case in two splits                 train=22 / val=5 / test=5",
+   "  PASS  every case in exactly one split       32 cases",
+   "  PASS  test set of at least 3 cases          5 test cases",
+   "  PASS  identical images kept in one split    0 group(s) of identical images, none split",
+   "  PASS  splits.json holds splits, committed   saved and committed",
+   "  PASS  DATA_CARD.md exists                   DATA_CARD.md",
+   "  PASS  DATA_CARD.md has every heading        10 headings",
+   "  PASS  DATA_CARD.md filled in                every section present has 5 words or more, no",
+   "                                              placeholder",
+   "  PASS  licence stated                        CC BY-SA 4.0",
+   "  PASS  known issues name the cases           names ['prostate_18', 'prostate_32']",
+   "  PASS  split sizes stated                    every split",
+   "  PASS  spacing and shape as measured         median spacing and slice range",
+   "  20/20 checks passed"
+  ],
+  "Exercise 2 \u00b7 specification and preprocessing": [
+   "Audit: Exercise 2 \u00b7 specification and preprocessing",
+   "  PASS  SPEC.md exists                            SPEC.md",
+   "  PASS  SPEC.md has every heading                 7 headings",
+   "  PASS  SPEC.md filled in                         every section present has 5 words or more, no",
+   "                                                  placeholder",
+   "  PASS  SPEC.md lists at least 5 checks           7 found",
+   "  PASS  SPEC.md states the target spacing         found",
+   "  PASS  SPEC.md names the input channels          ['T2', 'ADC']",
+   "  PASS  commits                                   3 (at least 1)",
+   "  PASS  AI-use line on every commit               3 commits",
+   "  PASS  AI use as: tool (model): what it did      3 commit(s) used AI",
+   "  PASS  SPEC.md complete before training          SPEC.md complete in commit 1, first training",
+   "                                                  file 'runs/baseline.json' in commit 2 (0 =",
+   "                                                  oldest; runs/, models/ and *train* files",
+   "                                                  count)",
+   "  PASS  every case: spacing                       32 cases",
+   "  PASS  every case: channels                      32 cases",
+   "  PASS  every case: orientation                   32 cases",
+   "  PASS  every case: image/label on same grid      32 cases",
+   "  PASS  every case: label values                  32 cases",
+   "  PASS  every case: resampling suits 'label'      32 cases",
+   "  PASS  every case: resampling suits 'image'      32 cases",
+   "  PASS  every case: label volumes kept            32 cases",
+   "  PASS  orientation                               got RAS, expected RAS",
+   "  PASS  same anatomy from an LPS copy             centroids 0.00 mm apart",
+   "  PASS  intensities normalized                    1st to 99th percentile -1.17 to 2.93, limit",
+   "                                                  plus or minus 10",
+   "  PASS  channels in order, normalized separately  each output follows its own input",
+   "  22/22 checks passed"
+  ],
+  "Exercise 2 \u00b7 sanity checks and the training run": [
+   "Audit: Exercise 2 \u00b7 sanity checks and the training run",
+   "  PASS  loss at initialisation               2.0152 vs expected about 1.8315",
+   "  PASS  overfits two patches (hard Dice)     [0.92, 0.99], loss at 8% of its start; 0.9 for each",
+   "                                             class, or for one and the loss halved",
+   "  PASS  no test case in training             22 cases",
+   "  PASS  loss history recorded and falling    100 epochs: 1.758 -> 0.367",
+   "  PASS  one training step within the budget  1.89 GB allocated at peak, budget 6 GB",
+   "  5/5 checks passed"
+  ],
+  "Exercise 3 \u00b7 evaluation": [
+   "Audit: Exercise 3 \u00b7 evaluation",
+   "  PASS  HD95, sheets 10 mm apart, stray voxel   yours: 10; 10 mm (95th percentile, spacing in",
+   "                                                mm)",
+   "  PASS  HD95, 6 mm along z                      yours: 6; 6 mm",
+   "  PASS  NSD of identical masks                  yours: 1; 1",
+   "  PASS  NSD, sheets 6 mm apart along z          yours: 0; 0 for a tolerance under 6 mm (spacing",
+   "                                                in mm)",
+   "  PASS  Dice of a null model                    yours: 0; 0",
+   "  PASS  empty ref., empty mask: NaN or 1        yours: nan; NaN (default) or 1",
+   "  PASS  empty ref., false positive: NaN or 0    yours: nan; NaN (default) or 0",
+   "  PASS  results columns                         case, label, dice, hd95_mm, nsd, ref_ml, pred_ml",
+   "  PASS  one row per test case and class         10 rows for 10 (case, class) pairs",
+   "  PASS  a saved mask for every test case        5 masks for 5 test cases",
+   "  PASS  Dice and volumes match the saved files  every case",
+   "  PASS  each zone matches its own label         median Dice [0.57 0.86], zones swapped [0.1",
+   "                                                0.02]",
+   "  PASS  every mask: image/label on same grid    5 masks",
+   "  PASS  every mask: label values                5 masks",
+   "  PASS  every mask: stored as integers          5 masks",
+   "  PASS  predict: on the grid (original)         same shape and affine",
+   "  PASS  predict: on the grid (LPS copy)         same shape and affine",
+   "  PASS  predict: on the grid (coarser copy)     same shape and affine",
+   "  PASS  predict: copies give the same result    foreground Dice: original 0.88, LPS copy 0.88,",
+   "                                                coarser copy 0.87 (0.1 apart allowed)",
+   "  PASS  REPORT.md exists                        REPORT.md",
+   "  PASS  REPORT.md has every heading             2 headings",
+   "  PASS  REPORT.md filled in                     every section present has 5 words or more, no",
+   "                                                placeholder",
+   "  PASS  worst case image linked                 ['figures/worst_reference.png',",
+   "                                                'figures/worst_prediction.png']",
+   "  23/23 checks passed"
+  ],
+  "Exercise 4 \u00b7 provenance log and report": [
+   "Audit: Exercise 4 \u00b7 provenance log and report",
+   "  PASS  commits                                   5 (at least 5)",
+   "  PASS  AI-use line on every commit               5 commits",
+   "  PASS  AI use as: tool (model): what it did      5 commit(s) used AI",
+   "  PASS  SPEC.md complete before training          SPEC.md complete in commit 1, first training",
+   "                                                  file 'runs/baseline.json' in commit 2 (0 =",
+   "                                                  oldest; runs/, models/ and *train* files",
+   "                                                  count)",
+   "  PASS  deliverables committed                    SPEC.md, DATA_CARD.md, REPORT.md,",
+   "                                                  PROVENANCE.md, PROMPTS.md, splits.json",
+   "  PASS  predictions committed                     5 files",
+   "  PASS  code committed                            it defines score_case and predict",
+   "  PASS  nothing left uncommitted                  clean",
+   "  PASS  PROVENANCE.md after the last change       the newest commit",
+   "  PASS  PROVENANCE.md lists every earlier commit  all",
+   "  PASS  PROVENANCE.md exists                      PROVENANCE.md",
+   "  PASS  PROVENANCE.md has every heading           3 headings",
+   "  PASS  PROVENANCE.md filled in                   every section present has 5 words or more, no",
+   "                                                  placeholder",
+   "  PASS  REPORT.md exists                          REPORT.md",
+   "  PASS  REPORT.md has every heading               5 headings",
+   "  PASS  REPORT.md filled in                       every section present has 5 words or more, no",
+   "                                                  placeholder",
+   "  PASS  at least three limitations                7 found",
+   "  PASS  PROMPTS.md filled in                      entries: 1",
+   "  PASS  PROMPTS.md names each agent and model     agents in AI-use lines: 1",
+   "  PASS  PROMPTS.md says what you checked          entries that name an agent: 1",
+   "  20/20 checks passed"
+  ],
+  "Modify \u00b7 target spacing 1.0 x 1.0 x 3.0 mm": [
+   "Audit: Modify \u00b7 target spacing 1.0 x 1.0 x 3.0 mm",
+   "  PASS  every case: spacing                       32 cases",
+   "  PASS  every case: channels                      32 cases",
+   "  PASS  every case: orientation                   32 cases",
+   "  PASS  every case: image/label on same grid      32 cases",
+   "  PASS  every case: label values                  32 cases",
+   "  PASS  every case: resampling suits 'label'      32 cases",
+   "  PASS  every case: resampling suits 'image'      32 cases",
+   "  PASS  every case: label volumes kept            32 cases",
+   "  PASS  orientation                               got RAS, expected RAS",
+   "  PASS  same anatomy from an LPS copy             centroids 0.00 mm apart",
+   "  PASS  intensities normalized                    1st to 99th percentile -1.61 to 2.55, limit",
+   "                                                  plus or minus 10",
+   "  PASS  channels in order, normalized separately  each output follows its own input",
+   "  PASS  SPEC.md exists                            SPEC.md",
+   "  PASS  SPEC.md has every heading                 7 headings",
+   "  PASS  SPEC.md filled in                         every section present has 5 words or more, no",
+   "                                                  placeholder",
+   "  PASS  SPEC.md lists at least 5 checks           7 found",
+   "  FAIL  SPEC.md states the target spacing         write (1.0, 1.0, 3.0) as three numbers, e.g.",
+   "                                                  0.6 x 0.6 x 4.0 mm",
+   "  PASS  SPEC.md names the input channels          ['T2', 'ADC']",
+   "  17/18 checks passed",
+   "median spacing: (307, 307, 20) | 1.0 x 1.0 x 3.0 mm: (192, 192, 24)"
+  ]
+ },
+ "runs": {
+  "cpu": 66.6,
+  "gpu-8gb": 123.0
+ }
+}

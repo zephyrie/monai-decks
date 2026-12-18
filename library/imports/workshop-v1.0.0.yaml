@@ -1,0 +1,80 @@
+# How the 1.0 workshop deck was split into the kit and library modules (tools/import_deck.py).
+# Kept as a record of where every module came from. The source deck no longer exists on main; to re-run the split,
+# restore it first (git show v1.0.0:slides/monai-workshop/index.tsx). Re-running overwrites the kit and modules.
+source: slides/monai-workshop/index.tsx
+source_ref: v1.0.0 (50580e4)
+kit_until_banner: Opening
+deck_banner: Deck
+kit_out: kit/monai-kit.tsx
+asset_rewrite:
+  ./assets/: "@assets/"
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+modules:
+  - id: opening
+    title: Opening
+    source: 1.0 workshop deck, v1.0.0 pages 1-2
+    minutes_per_page: 0.5
+    pages: [Cover, Agenda]
+  - id: why-monai
+    title: Why MONAI
+    source: 1.0 workshop deck, v1.0.0 pages 3-12
+    minutes_per_page: 1.2
+    pages: [DividerWhy, Instrument, Requirements, Fragmented, NotAHammer, WhatIs, Numbers, Growth, Principles, SinceV1]
+  - id: ecosystem
+    title: Ecosystem and status board
+    source: 1.0 workshop deck, v1.0.0 pages 13-17
+    minutes_per_page: 1.2
+    pages: [DividerEcosystem, Ecosystem, Workflow, Stack, Status2026]
+  - id: core-overview
+    title: MONAI Core tour
+    source: 1.0 workshop deck, v1.0.0 pages 18-27
+    minutes_per_page: 1.3
+    pages: [DividerCore, CorePrimitives, Transforms, DataCaching, Networks, LossesMetrics, Bundles, Auto3DSeg, Generative, Federated]
+  - id: core-walkthrough
+    title: "Core walkthrough: train a 3D spleen segmenter"
+    source: 1.0 workshop deck, v1.0.0 pages 28-34
+    minutes_per_page: 2.5
+    pages: [WalkCoreIntro, WalkCore1, WalkCore2, WalkCore3, WalkCore4, WalkCore5, WalkCore6]
+  - id: label-overview
+    title: MONAI Label tour
+    source: 1.0 workshop deck, v1.0.0 pages 35-40
+    minutes_per_page: 1.3
+    pages: [DividerLabel, LabelOverview, LabelUseCases, ViewerGallery, ActiveLearning, WhyLabel]
+  - id: label-walkthrough
+    title: Label walkthrough in 3D Slicer
+    source: 1.0 workshop deck, v1.0.0 pages 41-46
+    minutes_per_page: 2.2
+    pages: [WalkLabelIntro, WalkLabel1, WalkLabel2, WalkLabel3, WalkLabel4, QuoteCooper]
+  - id: foundation-models
+    title: "NVIDIA Open Models: Segment, Generate, Reason, licences"
+    source: 1.0 workshop deck, v1.0.0 pages 47-53
+    minutes_per_page: 1.4
+    pages: [DividerFoundation, Lineage, Segment, Generate, Reason, Agents, Licences]
+  - id: deploy-overview
+    title: "MONAI Deploy: the gap, and production use"
+    source: 1.0 workshop deck, v1.0.0 pages 54-55 and 58
+    minutes_per_page: 1.3
+    pages: [DividerDeploy, DeployGap, InProduction]
+  - id: deploy-walkthrough
+    title: "Deploy walkthrough: App SDK and MAP"
+    source: 1.0 workshop deck, v1.0.0 pages 56-57
+    minutes_per_page: 2.5
+    pages: [WalkDeploy1, WalkDeploy2]
+  - id: community
+    title: Community, governance, Advisory Board
+    source: 1.0 workshop deck, v1.0.0 pages 59-64
+    minutes_per_page: 1.0
+    pages: [DividerCommunity, Governance, AdvisoryBoard, WorkingGroups, Institutions, Voices]
+  - id: get-started
+    title: Get started and close
+    source: 1.0 workshop deck, v1.0.0 pages 65-68
+    minutes_per_page: 1.0
+    pages: [WhyReuse, Tutorials, GetStarted, Closing]
+  - id: sources
+    title: Sources
+    source: 1.0 workshop deck, v1.0.0 page 69
+    minutes_per_page: 0.2
+    pages: [Sources]

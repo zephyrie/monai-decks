@@ -1,0 +1,10 @@
+id: course-w08-support
+title: Course week 8 shared helpers
+pages: []
+source: MONAI Core course, week 8 (Workflows, engines, Bundles and the Model Zoo), commit 9083afd
+layers:
+- course
+support: true
+verified_against:
+  monai: 1.6.1
+minutes: 0.0

@@ -1,0 +1,10 @@
+id: course-w04-support
+title: Course week 4 shared helpers
+pages: []
+source: MONAI Core course, week 4 (Datasets, caching and patient-level splits), commit 9083afd
+layers:
+- course
+support: true
+verified_against:
+  monai: 1.6.1
+minutes: 0.0

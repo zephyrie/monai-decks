@@ -1,0 +1,6 @@
+id: volume-d
+title: 3D segmentation and inference (volume framing)
+pages: [VolD_Examples, VolD_Div1, VolD_Div2, VolD_Div3, VolD_Div4, VolD_Sources]
+source: Written for the library; facts and figures from the MONAI Core course, weeks 6-7 (commit 9083afd)
+layers: [course]
+minutes: 3.5

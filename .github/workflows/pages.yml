@@ -1,0 +1,60 @@
+name: Deploy deck to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 6 * * 1" # Mondays: rebuild so the live numbers stay current
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+
+      - uses: astral-sh/setup-uv@v10.2.0 # upstream publishes no floating major tag
+
+      - run: npm ci
+
+      - name: Generated decks match their recipes
+        run: uv run tools/assemble.py --check
+
+      - name: Typecheck
+        run: npx -p typescript tsc --noEmit
+
+      - id: pages
+        uses: actions/configure-pages@v6
+
+      - name: Build site (refreshes stats first)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: uv run tools/build_site.py --base "${{ steps.pages.outputs.base_path }}/" --refresh-stats --noindex --out _site
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}s/monai-301/
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

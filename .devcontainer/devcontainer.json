@@ -1,0 +1,15 @@
+// GitHub Codespaces or a VS Code dev container with everything the decks need: Node.js 24 and npm (as in CI), uv,
+// the npm packages, and the Python tools' environment. Then run `npm run dev` and open the forwarded port 5173.
+{
+  "name": "MONAI decks",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
+  "postCreateCommand": "curl -LsSf https://astral.sh/uv/0.12.17/install.sh | sh && ~/.local/bin/uv sync && npm ci",
+  "remoteEnv": { "PATH": "${containerEnv:PATH}:/home/node/.local/bin" },
+  "forwardPorts": [5173],
+  "portsAttributes": {
+    "5173": { "label": "open-slide dev server", "onAutoForward": "openBrowser" }
+  },
+  "customizations": {
+    "codespaces": { "openFiles": ["docs/customizing-decks.md"] }
+  }
+}

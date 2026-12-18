@@ -1,0 +1,14 @@
+id: ecosystem
+title: Ecosystem and status board
+pages:
+- DividerEcosystem
+- Ecosystem
+- Workflow
+- Stack
+- Status2026
+source: 1.0 workshop deck, v1.0.0 pages 13-17
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 6.0

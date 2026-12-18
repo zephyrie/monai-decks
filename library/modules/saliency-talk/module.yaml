@@ -1,0 +1,12 @@
+id: saliency-talk
+title: Saliency maps (topic talk framing)
+pages: [SalCover, Sal_Model, Sal_DivShows, Sal_DivSettings, Sal_DivCheck, Sal_Sources]
+source: >-
+  Written for the library. Sal_Model's facts come from the MONAI Core course (lessons/05_classification_2d,
+  docs/datasets.md, commit 9083afd) and assets/course/w09/stats.json. GradCAM and OcclusionSensitivity defaults, and
+  their 3D support, were run against MONAI 1.6.1; monai/visualize is unchanged in 1.6.2 (GitHub compare 1.6.1...1.6.2,
+  read 2026-12-11).
+layers: [course]
+minutes: 4.0
+verified_against:
+  monai: 1.6.1

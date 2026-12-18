@@ -1,0 +1,15 @@
+Build the training preprocessing for MSD Task09 Spleen
+(CT; label 0 background, 1 spleen): one MONAI Compose of
+dictionary transforms on the keys "image" and "label".
+1. LoadImaged, EnsureChannelFirstd. Keep the MetaTensors.
+2. Orientationd(axcodes="RAS").
+3. Spacingd(pixdim=(1.5, 1.5, 2.0),
+   mode=(____, ____)) because ____.
+4. ScaleIntensityRanged on "image": a_min=____, a_max=____,
+   b_min=0.0, b_max=1.0, clip=____ because ____.
+5. CropForegroundd(source_key="image").
+Split by ____ because ____. set_determinism(seed=0).
+For one training case, print before and after: shape,
+spacing, orientation, affine, image min and max, and the
+label's unique values. Print the case IDs in each split.
+List the assumptions you made. Show the real output.

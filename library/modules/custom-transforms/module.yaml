@@ -1,0 +1,15 @@
+id: custom-transforms
+title: Writing your own transform
+pages:
+- W3_Divider5
+- W3_Anatomy
+- W3_CheckIt
+- W3_PredictGlobal
+source: MONAI Core course, week 3 section 5 (pages 32-35), commit 9083afd
+layers:
+- course
+requires:
+- course-w03-support
+verified_against:
+  monai: 1.6.1
+minutes: 8.0

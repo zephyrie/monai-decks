@@ -1,0 +1,42 @@
+# Topic talk: saliency maps, adapted from the MONAI Core course (week 9, section 3). About 20 minutes in three
+# sections; each divider starts a section. Every example uses the course's 2D MedNIST classifier.
+id: monai-saliency
+title: "Topic · Saliency maps: what they show and how to check them"
+created: '2026-12-11T00:00:00.000Z'
+level: topic
+length: about 20 minutes
+prerequisites: What a classifier's logits and softmax are. The code slides use PyTorch and MONAI.
+audience: Clinicians and researchers who read saliency maps, and developers who make them with MONAI.
+outcome: Make a Grad-CAM or occlusion map in MONAI with its settings stated, spot the defaults that change it, and test what a map suggests by changing the image.
+call_to_action: State a saliency map's settings, and test what it suggests before you trust it.
+next:
+  links:
+    - {label: Set every saliency setting, where: "monai.visualize: GradCAM, OcclusionSensitivity", note: "Pass postprocessing, activate and class_idx. Print feature_map_size."}
+    - {label: Try a 3D example, where: "tutorials · interpretability/class_lung_lesion", note: "A 3D lung lesion classifier with Grad-CAM and occlusion."}
+    - {label: Run the sanity check, where: Adebayo et al. NeurIPS 2018, note: "Randomize the weights. A map that explains the model must change."}
+  notes: |
+    Three things to try with your own model. Set the saliency settings yourself, postprocessing, activate and class_idx, and print the feature map size of the layer you explain. Check the method on a toy model whose evidence you know before you trust it on a real one. And test what a map suggests by changing the image and watching the prediction. The MONAI tutorials include a 3D lung lesion classifier with Grad-CAM and occlusion, which is a good next step.
+modules:
+  - saliency-talk: [SalCover, Sal_Model]
+  # 01 What a saliency map shows (about 5 minutes)
+  - saliency-talk: [Sal_DivShows]
+  - audit-saliency: [W9_WhatSaliency, W9_GradCamPage, W9_OcclusionPage]
+  # 02 Settings that change the map (about 6 minutes)
+  - saliency-talk: [Sal_DivSettings]
+  - audit-saliency: [W9_Defaults, W9_PredictNormalizer, W9_ToyPage, W9_Resolution]
+  # 03 Checking what a map suggests (about 7 minutes)
+  - saliency-talk: [Sal_DivCheck]
+  - audit-saliency: [W9_Methods, W9_Randomization, W9_Shortcuts, W9_Intervention]
+  - saliency-talk: [Sal_Sources]
+  - "@next"
+  - get-started: [Closing]
+chapters:
+  Sal_DivShows: What a saliency map shows
+  Sal_DivSettings: Settings that change the map
+  Sal_DivCheck: Checking what a map suggests
+  Sal_Sources: null
+notes:
+  Closing: |
+    Thank you. MONAI's code is open source under Apache 2.0. A saliency map is a measurement with settings, so state them whenever you show one.
+
+    Let's take questions.

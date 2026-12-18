@@ -1,0 +1,20 @@
+id: loading-metatensor
+title: LoadImage, readers and MetaTensor
+pages:
+- W1_Divider3
+- W1_Ecosystem
+- W1_LoadImageReaders
+- W1_Walk1
+- W1_Walk2
+- W1_Walk3
+- W1_PredictDicomAffine
+- W1_DicomRoundTrip
+- W1_OneSeries
+source: MONAI Core course, week 1 section 3 (pages 19-27), commit 9083afd
+layers:
+- course
+requires:
+- course-w01-support
+verified_against:
+  monai: 1.6.1
+minutes: 13.5

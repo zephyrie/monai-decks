@@ -1,0 +1,45 @@
+# 401 · Volume B: Transforms. A 40-minute talk in four sections: why preprocess, a preprocessing pipeline, augmentation that keeps labels correct, and patches, seeds and your own transform. Each divider's notes give its timing.
+id: monai-401-b
+title: "401 · Volume B: Transforms"
+created: '2026-10-23T21:49:18.652Z'
+level: 401
+length: about 40 minutes
+prerequisites: PyTorch basics, and what voxel spacing, an affine and RAS orientation mean, as in Volume A.
+audience: Developers and researchers who build MONAI preprocessing and augmentation pipelines for 3D medical images.
+outcome: Build and check a preprocessing, augmentation and patch-sampling pipeline with MONAI dictionary transforms, and write and test a random transform that seeds correctly.
+call_to_action: Run the spleen tutorial and check its transforms.
+next:
+  links:
+    - {label: Run the spleen tutorial, where: github.com/Project-MONAI/tutorials, note: 3d_segmentation/spleen_segmentation_3d.ipynb}
+    - {label: Compare the Model Zoo bundle, where: github.com/Project-MONAI/model-zoo, note: spleen_ct_segmentation sets the same window and spacing.}
+    - {label: Check the defaults, where: docs.monai.io/en/stable/transforms.html, note: "prob, mode and padding_mode for every transform."}
+    - {label: Continue with Volume C, where: "401 · Volume C: Data and training", note: "Datasets, caching and data loaders."}
+  notes: |
+    Run the MONAI spleen segmentation tutorial and compare its transforms with this talk. Check the CT window, the spacing and the interpolation mode for each key, the padding mode of any spatial augmentation, and the sampler settings. Look at a few augmented draws with the label overlaid before you train. Volume C covers datasets, caching and data loaders, and Volume D covers Invertd, which maps a prediction back onto the original scan.
+chapters:
+  VolB_DivWhy: Why preprocess medical images
+  VolB_DivPipeline: A preprocessing pipeline
+  VolB_DivAugment: Augmentation that keeps labels correct
+  VolB_DivPatches: Patches, seeds and your own transform
+  VolB_Sources: Sources
+  DeckNext: null
+modules:
+  - volume-covers: [VolBCover]
+  - volume-b: [VolB_DivWhy]
+  - transforms-fundamentals: [W2_KernelVoxels, W2_IntensityUnits, W2_ThreeThings]
+  - volume-b: [VolB_DivPipeline]
+  - transforms-fundamentals: [W2_BlendOrCopy, W2_DictCode]
+  - preprocessing-pipeline: [W2_CentralCrop, W2_CtWindow, W2_MrZscore, W2_CtPipeline]
+  - volume-b: [VolB_DivAugment]
+  - augmentation-sampling: [W3_Families, W3_SpatialTable, W3_Units, W3_PaddingFigure, W3_IntensityFigure, W3_VisualQA]
+  - volume-b: [VolB_DivPatches]
+  - augmentation-sampling: [W3_Samplers, W3_PredictPosNeg, W3_CropFirst, W3_WhereRandomness]
+  - custom-transforms: [W3_Anatomy, W3_PredictGlobal, W3_CheckIt]
+  - volume-b: [VolB_Sources]
+  - "@next"
+  - get-started: [Closing]
+notes:
+  Closing: |
+    Thank you. MONAI is open source under the Apache 2.0 licence, so please use it, read the code, extend it, and contribute back.
+
+    Let's take questions.

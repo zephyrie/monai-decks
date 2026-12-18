@@ -1,0 +1,12 @@
+id: prompt-card-yours
+title: 'Prompt card: yours'
+pages:
+- W8_PromptCardPage
+source: MONAI Core course, week 8 prompt card (page 42), commit 9083afd
+layers:
+- course
+requires:
+- course-w08-support
+verified_against:
+  monai: 1.6.1
+minutes: 2.0

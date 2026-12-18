@@ -1,0 +1,296 @@
+{
+  "generated": "2026-09-29",
+  "sources": {
+    "github": "api.github.com/repos/Project-MONAI/*",
+    "pypi": "pypi.org/pypi/<pkg>/json",
+    "downloads": "pypistats.org (without mirrors) + static.pepy.tech badge",
+    "citations": "api.semanticscholar.org (arXiv:2211.02701)",
+    "models": "project-monai.github.io model_data.json + huggingface.co/api/models?author=MONAI",
+    "site_claims": "project-monai.github.io homepage (self-reported)"
+  },
+  "retrieved": {
+    "github": "2026-09-29",
+    "pypi": "2026-09-29",
+    "models": "2026-09-29",
+    "site_claims": "2026-09-29",
+    "downloads": "2026-09-29",
+    "citations": "2026-09-29"
+  },
+  "github": {
+    "MONAI": {
+      "stars": 8731,
+      "forks": 1639,
+      "contributors": 296,
+      "commits": 3519,
+      "pushed_at": "2026-09-29",
+      "archived": false
+    },
+    "MONAILabel": {
+      "stars": 892,
+      "forks": 269,
+      "contributors": 69,
+      "commits": 1041,
+      "pushed_at": "2026-09-29",
+      "archived": false
+    },
+    "monai-deploy-app-sdk": {
+      "stars": 138,
+      "forks": 70,
+      "contributors": 27,
+      "commits": 582,
+      "pushed_at": "2026-09-17",
+      "archived": false
+    },
+    "tutorials": {
+      "stars": 2557,
+      "forks": 804,
+      "contributors": 94,
+      "commits": 904,
+      "pushed_at": "2026-09-27",
+      "archived": false
+    },
+    "model-zoo": {
+      "stars": 341,
+      "forks": 106,
+      "contributors": 39,
+      "commits": 603,
+      "pushed_at": "2026-09-28",
+      "archived": false
+    },
+    "VISTA": {
+      "stars": 298,
+      "forks": 47,
+      "contributors": 9,
+      "commits": 63,
+      "pushed_at": "2026-07-06",
+      "archived": false
+    }
+  },
+  "pypi": {
+    "core": {
+      "package": "monai",
+      "version": "1.6.1",
+      "released": "2026-09-27",
+      "requires_python": ">=3.10",
+      "minor_releases": [
+        {
+          "version": "0.1.0",
+          "date": "2020-04-19"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2020-07-06"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2020-10-05"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2020-12-15"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2021-04-13"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2021-07-08"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2021-09-24"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2021-11-25"
+        },
+        {
+          "version": "0.9.0",
+          "date": "2022-06-13"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2022-09-16"
+        },
+        {
+          "version": "1.1.0",
+          "date": "2022-12-19"
+        },
+        {
+          "version": "1.2.0",
+          "date": "2023-06-08"
+        },
+        {
+          "version": "1.3.0",
+          "date": "2023-10-12"
+        },
+        {
+          "version": "1.4.0",
+          "date": "2024-10-16"
+        },
+        {
+          "version": "1.5.0",
+          "date": "2025-06-14"
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-06-22"
+        }
+      ]
+    },
+    "label": {
+      "package": "monailabel",
+      "version": "0.8.5",
+      "released": "2024-11-25",
+      "requires_python": ">=3.9",
+      "minor_releases": [
+        {
+          "version": "0.1.0",
+          "date": "2021-07-15"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2021-09-28"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2021-11-28"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2022-06-13"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2022-09-16"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2022-12-20"
+        },
+        {
+          "version": "0.7.0",
+          "date": "2023-06-10"
+        },
+        {
+          "version": "0.8.0",
+          "date": "2023-10-18"
+        }
+      ]
+    },
+    "deploy": {
+      "package": "monai-deploy-app-sdk",
+      "version": "4.0.0",
+      "released": "2026-06-13",
+      "requires_python": "<3.14,>=3.10",
+      "minor_releases": [
+        {
+          "version": "0.1.0",
+          "date": "2021-09-24"
+        },
+        {
+          "version": "0.2.0",
+          "date": "2021-11-24"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2022-04-22"
+        },
+        {
+          "version": "0.4.0",
+          "date": "2022-07-12"
+        },
+        {
+          "version": "0.5.0",
+          "date": "2022-10-19"
+        },
+        {
+          "version": "0.6.0",
+          "date": "2023-09-01"
+        },
+        {
+          "version": "1.0.0",
+          "date": "2024-04-12"
+        },
+        {
+          "version": "2.0.0",
+          "date": "2024-04-24"
+        },
+        {
+          "version": "3.0.0",
+          "date": "2025-04-23"
+        },
+        {
+          "version": "3.1.0",
+          "date": "2025-09-06"
+        },
+        {
+          "version": "3.2.0",
+          "date": "2025-10-01"
+        },
+        {
+          "version": "3.3.0",
+          "date": "2025-10-31"
+        },
+        {
+          "version": "3.4.0",
+          "date": "2025-12-07"
+        },
+        {
+          "version": "3.5.0",
+          "date": "2026-01-17"
+        },
+        {
+          "version": "4.0.0",
+          "date": "2026-06-13"
+        }
+      ]
+    }
+  },
+  "downloads": {
+    "last_month": 824386,
+    "last_week": 223172,
+    "monthly": [
+      {
+        "month": "2026-04",
+        "downloads": 376930
+      },
+      {
+        "month": "2026-05",
+        "downloads": 447608
+      },
+      {
+        "month": "2026-06",
+        "downloads": 475389
+      },
+      {
+        "month": "2026-07",
+        "downloads": 536783
+      },
+      {
+        "month": "2026-08",
+        "downloads": 737756
+      },
+      {
+        "month": "2026-09",
+        "downloads": 802895
+      }
+    ],
+    "cumulative_label": "12M"
+  },
+  "citations": {
+    "paper": "arXiv:2211.02701",
+    "count": 1098
+  },
+  "models": {
+    "model_zoo": 42,
+    "huggingface_monai_org": 42
+  },
+  "site_claims": {
+    "pip installs": "11.5M+",
+    "publications citing MONAI": "5K+",
+    "models in the Zoo": "40+",
+    "challenge wins": "20+"
+  }
+}

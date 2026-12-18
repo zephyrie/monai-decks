@@ -1,0 +1,16 @@
+id: directing-agents
+title: Directing a coding agent
+pages:
+- W5_Divider5
+- W5_WorkflowPage
+- W5_SpecPage
+- W5_AgentCheckPage
+- W5_DisclosePage
+source: MONAI Core course, week 5 section 5 (pages 37-41), commit 9083afd
+layers:
+- course
+requires:
+- course-w05-support
+verified_against:
+  monai: 1.6.1
+minutes: 10.0

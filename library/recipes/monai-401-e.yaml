@@ -1,0 +1,46 @@
+# 401 · Volume E: Bundles and reporting, adapted from the MONAI Core course (weeks 8 and 10). How a trained model
+# becomes something others can find, run, check and report on. A talk of about 40 minutes in four sections; each
+# divider starts a section. The systematic audit is in Volume F, saliency is the topic talk monai-saliency, and
+# fine-tuning stays in the library.
+id: monai-401-e
+title: "401 · Volume E: Bundles and reporting"
+created: '2026-10-23T21:49:18.652Z'
+level: 401
+length: about 40 minutes
+prerequisites: Training and evaluating a 3D segmentation model with MONAI, as covered in Volume D.
+audience: Developers who package, reuse or evaluate MONAI models.
+outcome: Read a Bundle's configs and the engine they run, download a Model Zoo bundle with its version pinned, run its own evaluation, and report results per case and class.
+call_to_action: Pin a Model Zoo bundle, run its own evaluation, and report the scores per case.
+next:
+  links:
+    - {label: Download and pin a bundle, where: huggingface.co/MONAI, note: "Pass version= and source=, then check the checksum."}
+    - {label: Read the config syntax, where: docs.monai.io · config_syntax, note: Read train.json before you run it.}
+    - {label: Report per case and class, where: Maier-Hein et al. Nat Methods 2024, note: How to choose and report segmentation metrics.}
+  notes: |
+    Three things to try this week. Download a bundle with its version and source pinned, and check the checksum of its weights. Read its train.json before you run anything, then run the bundle's own evaluation. And report the result per case and class, with distances in millimetres and a count of the values a metric couldn't score. The Bundle and Model Zoo tutorials in the MONAI tutorials repository go further, including transfer learning with a bundle.
+modules:
+  - volume-covers: [VolECover]
+  - volume-e: [VolE_DivBundle]
+  - workflows-bundles: [W8_BundleLayout, W8_MetadataPage, W8_SyntaxTable, W8_ConfigsAreCode]
+  - volume-e: [VolE_DivEngine, VolE_TrainerConfig]
+  - workflows-bundles: [W8_EventsPage]
+  - volume-e: [VolE_Defaults]
+  - workflows-bundles: [W8_SplitRule]
+  - volume-e: [VolE_DivZoo]
+  - workflows-bundles: [W8_PredictVersion, W8_PinCode, W8_LoadTwoWays, W8_RunEval, W8_SpleenResult, W8_Cautions]
+  - volume-e: [VolE_DivReport]
+  - evaluation-reporting: [W10_PerCase, W10_PredictHd, W10_EmptyClass, W10_Uncertainty]
+  - volume-e: [VolE_Sources]
+  - "@next"
+  - get-started: [Closing]
+chapters:
+  VolE_DivBundle: The Bundle format
+  VolE_DivEngine: What train.json runs
+  VolE_DivZoo: The Model Zoo
+  VolE_DivReport: Reporting results
+  VolE_Sources: null
+notes:
+  Closing: |
+    Thank you. MONAI's code is open source under Apache 2.0. Bundles and model weights state their own licences, so read each bundle's LICENSE and metadata before you build on it.
+
+    Let's take questions.

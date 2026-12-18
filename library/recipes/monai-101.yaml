@@ -1,0 +1,58 @@
+# 101 · Meet MONAI: a 30-minute introduction with no code.
+id: monai-101
+title: "101 · Meet MONAI"
+created: '2026-10-23T23:19:32.398Z'
+level: 101
+length: about 30 minutes
+prerequisites: No code, and no MONAI or deep learning background.
+chapter_numbers: false
+audience: Students, clinicians, meetups and journal clubs, and ML people new to medical imaging.
+outcome: Explain what MONAI is, name its projects and the NVIDIA Open Models, and pick one thing to try.
+call_to_action: Run your first MONAI tutorial.
+cover:
+  eyebrow: Medical Open Network for AI · 101
+  title: Open-source tools for medical imaging AI.
+  subtitle: What MONAI is, who builds it, and where you can start.
+  tags: [MONAI Core, MONAI Label, MONAI Deploy, NVIDIA Open Models]
+  notes: |
+    Welcome. This is a short introduction to MONAI, the open-source framework for medical imaging AI. There's no code today. We'll cover what MONAI is, who builds it, and where you can start.
+
+    Say who you are and how you use MONAI. You're presenting the community's material, so you don't need to speak for the project.
+agenda:
+  title: Five short parts.
+  rows:
+    - {title: Why MONAI, body: Why medical images need their own tools}
+    - {title: The ecosystem, body: Three projects and the models built on them}
+    - {title: The projects, body: "MONAI Core, Label, Deploy and NVIDIA Open Models, one slide each"}
+    - {title: The community, body: Who builds MONAI and how to take part}
+    - {title: Where to start, body: The first step for your role}
+  notes: |
+    The talk has five short parts: why MONAI exists, the ecosystem, one slide on each project, the community behind it, and where to start depending on what you do.
+next:
+  links:
+    - {label: Run a tutorial, where: github.com/Project-MONAI/tutorials, note: "Start with monai_101, then 3D spleen segmentation."}
+    - {label: Try a pretrained model, where: huggingface.co/MONAI, note: Bundles that include the configs to run them.}
+    - {label: Join the community, where: project-monai.github.io, note: "Working groups, Slack, and GitHub Discussions."}
+  notes: |
+    If you do one thing after this talk, run a tutorial. The monai_101 notebook is a ten-minute start, and the 3D spleen segmentation notebook shows a full pipeline.
+
+    If you'd rather start from a trained model, the Bundles on Hugging Face come with the configs to run them. And if you want to get involved, the working groups are open to anyone.
+modules:
+  - "@cover"
+  - "@agenda"
+  - why-monai: [Instrument, Fragmented, WhatIs, Numbers]
+  - ecosystem: [Ecosystem, Workflow]
+  - one-pagers
+  - community: [WorkingGroups, Institutions]
+  - learning-paths
+  - get-started: [GetStarted]
+  - "@next"
+  - get-started: [Closing]
+  - sources
+notes:
+  Ecosystem: |
+    MONAI Label handles annotation, MONAI Core handles training and research, and MONAI Deploy turns models into clinical applications. The version numbers on the cards come from PyPI.
+
+    Underneath them is a shared foundation: Bundles, the Model Zoo on Hugging Face, PyTorch, and medical imaging I/O.
+
+    The bottom row lists models built on MONAI, including NV-Segment, NV-Generate, and NV-Reason. Each project, and the NVIDIA Open Models, gets one slide in a moment.

@@ -1,0 +1,32 @@
+id: preprocessing-pipeline
+title: Spacing, intensity, foreground, inverses and lazy mode
+pages:
+- W2_Divider3
+- W2_OrientationPair
+- W2_ReadWarning
+- W2_PredictShape
+- W2_SpacingAudit
+- W2_PadOrCrop
+- W2_PredictCrop
+- W2_CentralCrop
+- W2_Divider4
+- W2_CtWindow
+- W2_HistWindow
+- W2_CropFg
+- W2_PredictNonzero
+- W2_MrZscore
+- W2_CtPipeline
+- W2_Divider5
+- W2_MetaHistory
+- W2_InverseFlow
+- W2_PredictLazy
+- W2_LazyFuse
+- W2_LazyBug
+source: MONAI Core course, week 2 sections 3-5 (pages 16-36), commit 9083afd
+layers:
+- course
+requires:
+- course-w02-support
+verified_against:
+  monai: 1.6.1
+minutes: 31.5

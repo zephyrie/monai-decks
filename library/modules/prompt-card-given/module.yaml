@@ -1,0 +1,12 @@
+id: prompt-card-given
+title: 'Prompt card: given'
+pages:
+- W0_PromptCardPage
+source: MONAI Core course, week 0 prompt card (page 42), commit 9083afd
+layers:
+- course
+requires:
+- course-w00-support
+verified_against:
+  monai: 1.6.1
+minutes: 2.0

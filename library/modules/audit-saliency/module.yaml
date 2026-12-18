@@ -1,0 +1,31 @@
+id: audit-saliency
+title: Systematic audit and saliency maps
+pages:
+- W9_Divider1
+- W9_Silent
+- W9_Ladder
+- W9_Invariants
+- W9_Evidence
+- W9_PredictExample
+- W9_WorkedFinding
+- W9_Calibration
+- W9_Divider3
+- W9_WhatSaliency
+- W9_GradCamPage
+- W9_OcclusionPage
+- W9_Defaults
+- W9_PredictNormalizer
+- W9_ToyPage
+- W9_Resolution
+- W9_Methods
+- W9_Randomization
+- W9_Shortcuts
+- W9_Intervention
+source: MONAI Core course, week 9 sections 1 and 3 (pages 3-10, 16-27), commit 9083afd
+layers:
+- course
+requires:
+- course-w09-support
+verified_against:
+  monai: 1.6.1
+minutes: 28.0

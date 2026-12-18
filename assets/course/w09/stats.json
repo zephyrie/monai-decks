@@ -1,0 +1,639 @@
+{
+ "saliency": {
+  "checkpoint": "week05_mednist_densenet121.pt",
+  "substitute": false,
+  "summary": {
+   "p_true": [
+    0.986,
+    0.9996
+   ],
+   "max_prob_drop": [
+    0.0004,
+    0.009
+   ],
+   "max_logit_drop": [
+    0.1353,
+    1.7643
+   ],
+   "rho_2x2": [
+    -0.9673,
+    0.9241
+   ],
+   "constant_2x2": 19,
+   "constant_4x4": 12,
+   "median_4x4": [
+    -0.3577,
+    0.515
+   ],
+   "rho_methods": [
+    -0.3214,
+    0.4408
+   ],
+   "cam_inside_null": 12,
+   "n_images": 12,
+   "draws": 5
+  },
+  "rows": [
+   {
+    "path": "AbdomenCT/009182.jpeg",
+    "class": "AbdomenCT",
+    "p_true": 0.9991,
+    "rho_random_2x2": [
+     -0.3044,
+     null,
+     -0.6533,
+     -0.8732,
+     -0.7344
+    ],
+    "rho_random_4x4": [
+     0.528,
+     0.4783,
+     -0.3475,
+     -0.1377,
+     0.0574
+    ],
+    "spread_2x2": {
+     "median": -0.6939,
+     "min": -0.8732,
+     "max": -0.3044,
+     "constant": 1
+    },
+    "spread_4x4": {
+     "median": 0.0574,
+     "min": -0.3475,
+     "max": 0.528,
+     "constant": 0
+    },
+    "rho_methods": 0.1493,
+    "cam_on_body": 1.0,
+    "null_on_body": [
+     0.9976,
+     1.0
+    ],
+    "body_share": 0.9983,
+    "max_prob_drop": 0.0078,
+    "max_logit_drop": 1.5928
+   },
+   {
+    "path": "AbdomenCT/004964.jpeg",
+    "class": "AbdomenCT",
+    "p_true": 0.9996,
+    "rho_random_2x2": [
+     -0.4133,
+     null,
+     -0.446,
+     -0.4293,
+     -0.6386
+    ],
+    "rho_random_4x4": [
+     0.7166,
+     0.4749,
+     -0.4471,
+     -0.0713,
+     0.4001
+    ],
+    "spread_2x2": {
+     "median": -0.4377,
+     "min": -0.6386,
+     "max": -0.4133,
+     "constant": 1
+    },
+    "spread_4x4": {
+     "median": 0.4001,
+     "min": -0.4471,
+     "max": 0.7166,
+     "constant": 0
+    },
+    "rho_methods": -0.0568,
+    "cam_on_body": 1.0,
+    "null_on_body": [
+     0.9976,
+     1.0
+    ],
+    "body_share": 0.999,
+    "max_prob_drop": 0.0004,
+    "max_logit_drop": 0.5121
+   },
+   {
+    "path": "BreastMRI/000217.jpeg",
+    "class": "BreastMRI",
+    "p_true": 0.9985,
+    "rho_random_2x2": [
+     0.8697,
+     0.2032,
+     -0.5373,
+     -0.5639,
+     -0.9673
+    ],
+    "rho_random_4x4": [
+     0.0788,
+     0.5924,
+     0.7793,
+     0.2571,
+     0.3837
+    ],
+    "spread_2x2": {
+     "median": -0.5373,
+     "min": -0.9673,
+     "max": 0.8697,
+     "constant": 0
+    },
+    "spread_4x4": {
+     "median": 0.3837,
+     "min": 0.0788,
+     "max": 0.7793,
+     "constant": 0
+    },
+    "rho_methods": 0.1399,
+    "cam_on_body": 0.0,
+    "null_on_body": [
+     0.0,
+     0.3705
+    ],
+    "body_share": 0.1963,
+    "max_prob_drop": 0.0013,
+    "max_logit_drop": 0.4882
+   },
+   {
+    "path": "BreastMRI/000760.jpeg",
+    "class": "BreastMRI",
+    "p_true": 0.9987,
+    "rho_random_2x2": [
+     0.8605,
+     -0.2554,
+     -0.6074,
+     -0.7563,
+     -0.7632
+    ],
+    "rho_random_4x4": [
+     0.5115,
+     0.5525,
+     0.8061,
+     -0.025,
+     0.5118
+    ],
+    "spread_2x2": {
+     "median": -0.6074,
+     "min": -0.7632,
+     "max": 0.8605,
+     "constant": 0
+    },
+    "spread_4x4": {
+     "median": 0.5118,
+     "min": -0.025,
+     "max": 0.8061,
+     "constant": 0
+    },
+    "rho_methods": 0.4408,
+    "cam_on_body": 0.0,
+    "null_on_body": [
+     0.0,
+     0.4047
+    ],
+    "body_share": 0.2666,
+    "max_prob_drop": 0.0025,
+    "max_logit_drop": 0.6989
+   },
+   {
+    "path": "CXR/009696.jpeg",
+    "class": "CXR",
+    "p_true": 0.9988,
+    "rho_random_2x2": [
+     0.7056,
+     null,
+     null,
+     null,
+     null
+    ],
+    "rho_random_4x4": [
+     0.3091,
+     null,
+     null,
+     null,
+     0.721
+    ],
+    "spread_2x2": {
+     "median": 0.7056,
+     "min": 0.7056,
+     "max": 0.7056,
+     "constant": 4
+    },
+    "spread_4x4": {
+     "median": 0.515,
+     "min": 0.3091,
+     "max": 0.721,
+     "constant": 3
+    },
+    "rho_methods": 0.0241,
+    "cam_on_body": 1.0,
+    "null_on_body": [
+     0.7634,
+     1.0
+    ],
+    "body_share": 0.9287,
+    "max_prob_drop": 0.0019,
+    "max_logit_drop": 0.6886
+   },
+   {
+    "path": "CXR/007432.jpeg",
+    "class": "CXR",
+    "p_true": 0.9991,
+    "rho_random_2x2": [
+     0.8044,
+     null,
+     null,
+     null,
+     null
+    ],
+    "rho_random_4x4": [
+     0.45,
+     null,
+     null,
+     null,
+     0.4177
+    ],
+    "spread_2x2": {
+     "median": 0.8044,
+     "min": 0.8044,
+     "max": 0.8044,
+     "constant": 4
+    },
+    "spread_4x4": {
+     "median": 0.4339,
+     "min": 0.4177,
+     "max": 0.45,
+     "constant": 3
+    },
+    "rho_methods": 0.3517,
+    "cam_on_body": 0.7835,
+    "null_on_body": [
+     0.7383,
+     0.9247
+    ],
+    "body_share": 0.9426,
+    "max_prob_drop": 0.0017,
+    "max_logit_drop": 0.8356
+   },
+   {
+    "path": "ChestCT/009696.jpeg",
+    "class": "ChestCT",
+    "p_true": 0.986,
+    "rho_random_2x2": [
+     0.7979,
+     -0.9125,
+     null,
+     -0.5602,
+     -0.3574
+    ],
+    "rho_random_4x4": [
+     0.1697,
+     -0.2392,
+     null,
+     -0.4234,
+     0.4089
+    ],
+    "spread_2x2": {
+     "median": -0.4588,
+     "min": -0.9125,
+     "max": 0.7979,
+     "constant": 1
+    },
+    "spread_4x4": {
+     "median": -0.0347,
+     "min": -0.4234,
+     "max": 0.4089,
+     "constant": 1
+    },
+    "rho_methods": 0.3863,
+    "cam_on_body": 0.9415,
+    "null_on_body": [
+     0.8062,
+     1.0
+    ],
+    "body_share": 0.832,
+    "max_prob_drop": 0.0089,
+    "max_logit_drop": 0.2814
+   },
+   {
+    "path": "ChestCT/007432.jpeg",
+    "class": "ChestCT",
+    "p_true": 0.9908,
+    "rho_random_2x2": [
+     0.8243,
+     -0.3668,
+     null,
+     null,
+     -0.9466
+    ],
+    "rho_random_4x4": [
+     -0.4091,
+     0.2298,
+     null,
+     0.4294,
+     0.6368
+    ],
+    "spread_2x2": {
+     "median": -0.3668,
+     "min": -0.9466,
+     "max": 0.8243,
+     "constant": 2
+    },
+    "spread_4x4": {
+     "median": 0.3296,
+     "min": -0.4091,
+     "max": 0.6368,
+     "constant": 1
+    },
+    "rho_methods": -0.3162,
+    "cam_on_body": 1.0,
+    "null_on_body": [
+     0.7306,
+     1.0
+    ],
+    "body_share": 0.8699,
+    "max_prob_drop": 0.0017,
+    "max_logit_drop": 0.1353
+   },
+   {
+    "path": "Hand/009696.jpeg",
+    "class": "Hand",
+    "p_true": 0.9969,
+    "rho_random_2x2": [
+     0.4542,
+     0.8244,
+     null,
+     -0.1705,
+     0.0697
+    ],
+    "rho_random_4x4": [
+     0.3812,
+     0.7618,
+     null,
+     0.3942,
+     -0.3496
+    ],
+    "spread_2x2": {
+     "median": 0.262,
+     "min": -0.1705,
+     "max": 0.8244,
+     "constant": 1
+    },
+    "spread_4x4": {
+     "median": 0.3877,
+     "min": -0.3496,
+     "max": 0.7618,
+     "constant": 1
+    },
+    "rho_methods": -0.0068,
+    "cam_on_body": 0.2052,
+    "null_on_body": [
+     0.1908,
+     0.4522
+    ],
+    "body_share": 0.4766,
+    "max_prob_drop": 0.0062,
+    "max_logit_drop": 0.852
+   },
+   {
+    "path": "Hand/007432.jpeg",
+    "class": "Hand",
+    "p_true": 0.9984,
+    "rho_random_2x2": [
+     -0.3663,
+     0.7695,
+     null,
+     -0.6139,
+     0.3284
+    ],
+    "rho_random_4x4": [
+     0.5026,
+     0.7659,
+     null,
+     0.3555,
+     -0.2887
+    ],
+    "spread_2x2": {
+     "median": -0.0189,
+     "min": -0.6139,
+     "max": 0.7695,
+     "constant": 1
+    },
+    "spread_4x4": {
+     "median": 0.429,
+     "min": -0.2887,
+     "max": 0.7659,
+     "constant": 1
+    },
+    "rho_methods": 0.1322,
+    "cam_on_body": 0.1082,
+    "null_on_body": [
+     0.0336,
+     1.0
+    ],
+    "body_share": 0.7034,
+    "max_prob_drop": 0.0064,
+    "max_logit_drop": 1.2556
+   },
+   {
+    "path": "HeadCT/008919.jpeg",
+    "class": "HeadCT",
+    "p_true": 0.9981,
+    "rho_random_2x2": [
+     null,
+     0.9241,
+     0.9142,
+     -0.9598,
+     null
+    ],
+    "rho_random_4x4": [
+     null,
+     -0.1384,
+     -0.5771,
+     -0.6094,
+     0.6215
+    ],
+    "spread_2x2": {
+     "median": 0.9142,
+     "min": -0.9598,
+     "max": 0.9241,
+     "constant": 2
+    },
+    "spread_4x4": {
+     "median": -0.3577,
+     "min": -0.6094,
+     "max": 0.6215,
+     "constant": 1
+    },
+    "rho_methods": -0.3214,
+    "cam_on_body": 0.9835,
+    "null_on_body": [
+     0.9829,
+     1.0
+    ],
+    "body_share": 0.9927,
+    "max_prob_drop": 0.0033,
+    "max_logit_drop": 0.7047
+   },
+   {
+    "path": "HeadCT/007857.jpeg",
+    "class": "HeadCT",
+    "p_true": 0.999,
+    "rho_random_2x2": [
+     null,
+     0.4157,
+     0.6308,
+     -0.4066,
+     null
+    ],
+    "rho_random_4x4": [
+     null,
+     0.1962,
+     -0.4932,
+     -0.4661,
+     -0.1713
+    ],
+    "spread_2x2": {
+     "median": 0.4157,
+     "min": -0.4066,
+     "max": 0.6308,
+     "constant": 2
+    },
+    "spread_4x4": {
+     "median": -0.3187,
+     "min": -0.4932,
+     "max": 0.1962,
+     "constant": 1
+    },
+    "rho_methods": 0.0346,
+    "cam_on_body": 0.978,
+    "null_on_body": [
+     0.9562,
+     1.0
+    ],
+    "body_share": 0.9858,
+    "max_prob_drop": 0.009,
+    "max_logit_drop": 1.7643
+   }
+  ],
+  "intervention": {
+   "per_class": 100,
+   "black_image": "BreastMRI",
+   "accuracy": {
+    "original": 0.9983,
+    "background set to 0": 0.98,
+    "body removed": 0.17
+   },
+   "by_class": {
+    "original": {
+     "AbdomenCT": 1.0,
+     "BreastMRI": 1.0,
+     "CXR": 0.99,
+     "ChestCT": 1.0,
+     "Hand": 1.0,
+     "HeadCT": 1.0
+    },
+    "background set to 0": {
+     "AbdomenCT": 1.0,
+     "BreastMRI": 1.0,
+     "CXR": 0.99,
+     "ChestCT": 0.89,
+     "Hand": 1.0,
+     "HeadCT": 1.0
+    },
+    "body removed": {
+     "AbdomenCT": 0.0,
+     "BreastMRI": 1.0,
+     "CXR": 0.0,
+     "ChestCT": 0.02,
+     "Hand": 0.0,
+     "HeadCT": 0.0
+    }
+   },
+   "body_share": {
+    "AbdomenCT": 0.9956,
+    "BreastMRI": 0.2578,
+    "CXR": 0.9106,
+    "ChestCT": 0.6405,
+    "Hand": 0.6277,
+    "HeadCT": 0.9893
+   }
+  }
+ },
+ "survey": {
+  "read": "2026-10-22",
+  "pypi": {
+   "monai": [
+    "1.6.1",
+    "2026-09-27"
+   ],
+   "monailabel": [
+    "0.8.5",
+    "2024-11-25"
+   ],
+   "monai-deploy-app-sdk": [
+    "4.0.0",
+    "2026-06-13"
+   ]
+  },
+  "monai_1_4": {
+   "date": "2024-10-16",
+   "quote": "Integrated generative refactor into the core (#7886, #7962)",
+   "source": "https://github.com/Project-MONAI/MONAI/releases/tag/1.4.0"
+  },
+  "skills": {
+   "skills": 12,
+   "verifiers": 9,
+   "licence": "Apache-2.0",
+   "site": "https://project-monai.github.io/skills",
+   "repo": "https://github.com/NVIDIA-Medtech/medical-AI-skills",
+   "commit": "b8538db",
+   "commit_date": "2026-10-06",
+   "spleen_bounds_json_ml": [
+    30,
+    500
+   ],
+   "spleen_bounds_skill_md_ml": [
+    50,
+    500
+   ]
+  },
+  "licences": [
+   {
+    "model": "NV-Segment-CT",
+    "where": "hf: nvidia/NV-Segment-CT",
+    "licence": "NVIDIA Open Model License",
+    "commercial": "allowed"
+   },
+   {
+    "model": "NV-Segment-CTMR",
+    "where": "hf: nvidia/NV-Segment-CTMR",
+    "licence": "NVIDIA OneWay Non-Commercial",
+    "commercial": "no; binds derivatives"
+   },
+   {
+    "model": "NV-Generate-CT",
+    "where": "hf: nvidia/NV-Generate-CT",
+    "licence": "Open Model License (metadata); text links another",
+    "commercial": "check"
+   },
+   {
+    "model": "NV-Generate-MR",
+    "where": "hf: nvidia/NV-Generate-MR",
+    "licence": "NVIDIA OneWay Non-Commercial",
+    "commercial": "no; binds derivatives"
+   },
+   {
+    "model": "NV-Generate-MR-Brain",
+    "where": "hf: nvidia/NV-Generate-MR-Brain",
+    "licence": "NVIDIA Open Model License",
+    "commercial": "allowed"
+   },
+   {
+    "model": "vista3d, maisi_ct_generative",
+    "where": "Model Zoo bundles",
+    "licence": "code Apache-2.0; weights research only",
+    "commercial": "no; binds derivatives"
+   }
+  ]
+ }
+}

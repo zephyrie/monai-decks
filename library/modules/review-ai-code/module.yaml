@@ -1,0 +1,7 @@
+id: review-ai-code
+title: Reviewing MONAI code an agent wrote
+pages: [ReviewWhy, ReviewChecks, ReviewAsk]
+source: Written for the library; the checks follow the medical imaging invariants in the MONAI Agent Kit draft (course_design/monai-agent-kit, commit 7086379)
+verified_against:
+  monai: 1.6.1
+minutes: 4.5

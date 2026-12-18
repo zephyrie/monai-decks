@@ -1,0 +1,42 @@
+id: pytorch-essentials
+title: PyTorch essentials for MONAI
+pages:
+- W0_Divider2
+- W0_TensorProps
+- W0_ChannelsFirst
+- W0_PredictUint8
+- W0_Uint8Wrap
+- W0_Broadcasting
+- W0_PredictBroadcast
+- W0_Devices
+- W0_JpegToBatch
+- W0_Divider3
+- W0_Autograd
+- W0_PredictAccumulate
+- W0_FiveLines
+- W0_TinyCnn
+- W0_CrossEntropy
+- W0_PredictInitLoss
+- W0_TrainEval
+- W0_Divider4
+- W0_DatasetCode
+- W0_LoaderPage
+- W0_PredictBatches
+- W0_Workers
+- W0_LookAtImages
+- W0_SplitPatient
+- W0_Divider5
+- W0_EpochLoop
+- W0_Curves
+- W0_PerClass
+- W0_PredictEval
+- W0_SaveAudit
+- W0_CarriesOver
+source: MONAI Core course, week 0 sections 2-5 (pages 11-41), commit 9083afd
+layers:
+- course
+requires:
+- course-w00-support
+verified_against:
+  monai: 1.6.1
+minutes: 46.5

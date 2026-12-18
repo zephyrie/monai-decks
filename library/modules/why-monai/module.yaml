@@ -1,0 +1,21 @@
+id: why-monai
+title: Why MONAI
+pages:
+- DividerWhy
+- Instrument
+- Requirements
+- Fragmented
+- NotAHammer
+- WhatIs
+- Numbers
+- Growth
+- Principles
+- SinceV1
+source: 1.0 workshop deck, v1.0.0 pages 3-12
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 12.0
+variants:
+- DividerWhyTour

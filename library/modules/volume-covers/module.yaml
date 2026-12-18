@@ -1,0 +1,13 @@
+id: volume-covers
+title: Covers for the 401 volumes
+pages:
+- VolACover
+- VolBCover
+- VolCCover
+- VolDCover
+- VolECover
+- VolFCover
+source: Written for the library (based on the MONAI Core course cover)
+layers:
+- course
+minutes: 2.5

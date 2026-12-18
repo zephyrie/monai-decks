@@ -1,0 +1,14 @@
+id: verifiers
+title: Verifiers for agent output
+pages:
+- W9_Verifier
+- W9_PredictSpleen
+- W9_SpecsToo
+source: MONAI Core course, week 9 section 4 (pages 35-37), commit 9083afd
+layers:
+- course
+requires:
+- course-w09-support
+verified_against:
+  monai: 1.6.1
+minutes: 5.4

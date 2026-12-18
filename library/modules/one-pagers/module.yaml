@@ -1,0 +1,9 @@
+id: one-pagers
+title: One slide per project (Core, Label, Deploy, NVIDIA Open Models)
+pages: [CoreOnePage, LabelOnePage, DeployOnePage, NvModelsOnePage]
+source: Written for the library; facts from the 1.0 deck chapters 03-06 and assets/stats.json
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 6.0

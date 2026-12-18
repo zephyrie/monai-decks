@@ -1,0 +1,17 @@
+id: community
+title: Community, governance, Advisory Board
+pages:
+- DividerCommunity
+- Governance
+- AdvisoryBoard
+- WorkingGroups
+- Institutions
+- Voices
+source: 1.0 workshop deck, v1.0.0 pages 59-64
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 6.0
+variants:
+- DividerCommunityTour

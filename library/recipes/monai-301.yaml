@@ -1,0 +1,26 @@
+# 301 · Build with MONAI: the half-day workshop. The 1.0 deck's pages plus the review pages after the Core walkthrough.
+id: monai-301
+title: "301 · Build with MONAI"
+created: '2026-09-30T01:21:42.452Z'
+level: 301
+length: about 3 hours
+prerequisites: Comfortable reading Python and PyTorch code.
+audience: Developers who will build with MONAI, at workshops, dev days and GTC sessions.
+outcome: "Follow and adapt the three walkthroughs: train a 3D segmenter, label in 3D Slicer, and package a MAP."
+call_to_action: Rerun the walkthroughs on your own data.
+modules:
+  - opening
+  - why-monai
+  - ecosystem
+  - core-overview
+  - core-walkthrough
+  - review-ai-code
+  - label-overview
+  - label-walkthrough
+  - foundation-models
+  - deploy-overview: [DividerDeploy, DeployGap]
+  - deploy-walkthrough
+  - deploy-overview: [InProduction]
+  - community
+  - get-started
+  - sources

@@ -1,0 +1,41 @@
+# 401 · Volume D: 3D segmentation and inference. A talk of about 40 minutes in four sections, adapted from the MONAI Core course (weeks 6-7).
+id: monai-401-d
+title: "401 · Volume D: 3D segmentation and inference"
+created: '2026-10-23T21:49:18.652Z'
+level: 401
+length: about 40 minutes
+prerequisites: Datasets, caching and the training loop, as in Volume C, and what Dice and a U-Net are.
+audience: Developers who train and evaluate 3D segmentation models with MONAI.
+outcome: Fit a 3D segmentation network in GPU memory, run sliding-window inference, and evaluate each case on the scan's own grid.
+call_to_action: Run MONAI's spleen tutorial; score each scan on its grid.
+next:
+  links:
+    - {label: Train and evaluate a 3D segmenter, where: Project-MONAI/tutorials · 3d_segmentation, note: "spleen_segmentation_3d.ipynb, with Dice on the original spacing."}
+    - {label: Start from a trained bundle, where: github.com/Project-MONAI/model-zoo, note: spleen_ct_segmentation holds the settings used here.}
+    - {label: Choose metrics for your task, where: Metrics Reloaded · Nat Methods 2024, note: Which overlap and boundary metrics fit a problem.}
+    - {label: Run and report a bundle, where: 401 · Volume E, note: "Bundle configs, the Model Zoo and per-case reports."}
+  notes: |
+    Run MONAI's 3D spleen segmentation tutorial. It trains on patches, validates with sliding windows, and has a section that scores the prediction on each scan's original spacing with Invertd. Then evaluate its predictions the way this talk did. Invert the probabilities before the argmax, pass each scan's spacing to the distance metrics, and report every case and class.
+
+    The Model Zoo spleen bundle holds the inference settings used in this talk. Metrics Reloaded helps you choose metrics for your own task, and Volume E covers Bundle configs, the Model Zoo and reporting results per case.
+chapters:
+  VolD_Examples: The examples
+  VolD_Div1: Networks and GPU memory
+  VolD_Div2: Losses and metrics
+  VolD_Div3: Sliding windows and inversion
+  VolD_Div4: Evaluation per case
+  VolD_Sources: Sources
+  DeckNext: null
+modules:
+  - volume-covers: [VolDCover]
+  - volume-d: [VolD_Examples, VolD_Div1]
+  - segmentation-3d: [W6_FourNets, W6_AtAGlance, W6_WholeCT, W6_MemoryParts, W6_AmpTable]
+  - volume-d: [VolD_Div2]
+  - segmentation-3d: [W6_LossFamily, W6_ThreeArgs, W6_PredictBackground, W6_Recipe]
+  - volume-d: [VolD_Div3]
+  - inference-evaluation: [W7_InfererCode, W7_PredictSmall, W7_SweepTable, W7_PredictShapes, W7_InvertFigure]
+  - volume-d: [VolD_Div4]
+  - inference-evaluation: [W7_MetricsTable, W7_ToyMetrics, W7_PredictEmpty, W7_WorstCases]
+  - volume-d: [VolD_Sources]
+  - "@next"
+  - get-started: [Closing]

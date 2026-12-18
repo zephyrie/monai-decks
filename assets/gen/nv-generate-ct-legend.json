@@ -1,0 +1,279 @@
+{
+  "figure": "nv-generate-ct-pair.png",
+  "view": "coronal slice 233 (left: synthetic CT; right: + paired anatomy mask)",
+  "window": {
+    "width": 400.0,
+    "level": 40.0
+  },
+  "background": "#0B1120",
+  "entries": [
+    {
+      "name": "Lungs",
+      "color": "#5DADE2",
+      "fill_alpha": 0.34,
+      "structures": [
+        "left lung lower lobe",
+        "left lung upper lobe",
+        "right lung lower lobe",
+        "right lung middle lobe",
+        "right lung upper lobe"
+      ]
+    },
+    {
+      "name": "Airway",
+      "color": "#A8E6F0",
+      "fill_alpha": 0.55,
+      "structures": [
+        "airway",
+        "trachea"
+      ]
+    },
+    {
+      "name": "Heart",
+      "color": "#E5484D",
+      "fill_alpha": 0.48,
+      "structures": [
+        "heart",
+        "left atrial appendage"
+      ]
+    },
+    {
+      "name": "Arteries",
+      "color": "#FF8A5B",
+      "fill_alpha": 0.55,
+      "structures": [
+        "aorta",
+        "left iliac artery",
+        "left subclavian artery"
+      ]
+    },
+    {
+      "name": "Veins",
+      "color": "#5B7CFA",
+      "fill_alpha": 0.52,
+      "structures": [
+        "hepatic vessel",
+        "inferior vena cava",
+        "left iliac vena",
+        "portal vein and splenic vein",
+        "pulmonary vein",
+        "right iliac vena"
+      ]
+    },
+    {
+      "name": "Liver",
+      "color": "#F2B33D",
+      "fill_alpha": 0.45,
+      "structures": [
+        "liver"
+      ]
+    },
+    {
+      "name": "Spleen",
+      "color": "#A07CF0",
+      "fill_alpha": 0.5,
+      "structures": [
+        "spleen"
+      ]
+    },
+    {
+      "name": "Stomach",
+      "color": "#F06EAA",
+      "fill_alpha": 0.48,
+      "structures": [
+        "stomach"
+      ]
+    },
+    {
+      "name": "Esophagus",
+      "color": "#F7A8CF",
+      "fill_alpha": 0.55,
+      "structures": [
+        "esophagus"
+      ]
+    },
+    {
+      "name": "Pancreas",
+      "color": "#FFC7A1",
+      "fill_alpha": 0.52,
+      "structures": [
+        "pancreas"
+      ]
+    },
+    {
+      "name": "Adrenal glands",
+      "color": "#D8F07A",
+      "fill_alpha": 0.6,
+      "structures": [
+        "left adrenal gland",
+        "right adrenal gland"
+      ]
+    },
+    {
+      "name": "Bowel",
+      "color": "#D8BC8E",
+      "fill_alpha": 0.4,
+      "structures": [
+        "colon",
+        "duodenum",
+        "small bowel"
+      ]
+    },
+    {
+      "name": "Bones",
+      "color": "#EDE3CC",
+      "fill_alpha": 0.28,
+      "structures": [
+        "left humerus",
+        "left rib 1",
+        "left rib 10",
+        "left rib 2",
+        "left rib 3",
+        "left rib 4",
+        "left rib 5",
+        "left rib 6",
+        "left rib 7",
+        "left rib 8",
+        "left rib 9",
+        "right hip",
+        "right humerus",
+        "right rib 1",
+        "right rib 10",
+        "right rib 2",
+        "right rib 3",
+        "right rib 4",
+        "right rib 5",
+        "right rib 6",
+        "right rib 7",
+        "right rib 8",
+        "right rib 9"
+      ]
+    },
+    {
+      "name": "Muscles",
+      "color": "#8FA6C4",
+      "fill_alpha": 0.36,
+      "structures": [
+        "left iliopsoas",
+        "right iliopsoas"
+      ]
+    }
+  ],
+  "panels_figure": {
+    "figure": "nv-generate-ct-panels.png",
+    "order": [
+      "axial",
+      "coronal",
+      "sagittal"
+    ],
+    "slice_index": {
+      "axial": 336,
+      "coronal": 233,
+      "sagittal": 253
+    },
+    "grid_mm": [
+      1.0058939456939697,
+      1.0058939456939697,
+      1.0058939456939697
+    ]
+  },
+  "display": {
+    "orientation": "radiological: patient right on image left; axial anterior up; sagittal anterior left",
+    "notes": "display only: detached CT table blanked; 14 mm at the volume faces not shown"
+  },
+  "generation": {
+    "upstream": {
+      "repo": "https://github.com/NVIDIA-Medtech/NV-Generate-CTMR.git",
+      "commit": "da438fec6484cdb6f421f8c7051d954ebefff730",
+      "license": "Apache-2.0"
+    },
+    "weights": {
+      "hf_repo": "nvidia/NV-Generate-CT",
+      "hf_revision": "48a68e95c77a095870e3374f5b2cca1dd211f317",
+      "license": "NVIDIA Open Model License",
+      "license_url": "https://www.nvidia.com/en-us/agreements/enterprise-software/nvidia-open-model-license/"
+    },
+    "command": "python -m scripts.inference -t ./configs/config_network_rflow.json -i config_infer.json -e environment_rflow-ct.json --random-seed 0 --version rflow-ct",
+    "settings": {
+      "version": "rflow-ct",
+      "seed": 0,
+      "num_inference_steps": 30,
+      "output_size": [
+        512,
+        512,
+        512
+      ],
+      "spacing_mm": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "body_region": [
+        "chest",
+        "abdomen"
+      ],
+      "anatomy_list": [
+        "liver",
+        "spleen",
+        "pancreas",
+        "right kidney",
+        "left kidney",
+        "gallbladder",
+        "stomach",
+        "esophagus",
+        "duodenum",
+        "small bowel",
+        "colon",
+        "heart",
+        "aorta",
+        "inferior vena cava",
+        "portal vein and splenic vein",
+        "left lung upper lobe",
+        "left lung lower lobe",
+        "right lung upper lobe",
+        "right lung middle lobe",
+        "right lung lower lobe",
+        "airway",
+        "right adrenal gland",
+        "left adrenal gland",
+        "left iliopsoas",
+        "right iliopsoas",
+        "left autochthon",
+        "right autochthon"
+      ],
+      "controllable_anatomy_size": [],
+      "mask_source": "MAISI mask database lookup + augmentation (README 2.3 default, Path B)",
+      "mask_db_entry": "all_masks_flexible_size_and_spacing_4000/Task03/labelsTr/liver_105_zs178_133combined_aug_wbdm.nii.gz",
+      "mask_resampled_to_target_grid": false,
+      "autoencoder_sliding_window_infer_size": [
+        48,
+        48,
+        16
+      ],
+      "autoencoder_sliding_window_infer_overlap": 0.4,
+      "autoencoder_tp_num_splits": 4
+    },
+    "runtime_s": {
+      "diffusion_controlnet_30_steps": 14.58306336402893,
+      "vae_decode": 26.77997851371765,
+      "mask_preparation": 2.708073854446411,
+      "scripts_inference_wall_incl_model_load": 66.9
+    },
+    "gpu": {
+      "name": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+      "torch_peak_allocated_gb": 17.27,
+      "process_peak_nvidia_smi_gib": 22.82
+    },
+    "software": {
+      "torch": "2.14.0+cu130",
+      "cuda": "13.0",
+      "monai": "1.6.1"
+    },
+    "outputs": {
+      "image": "sample_20260930_013357_478312_image.nii.gz",
+      "label": "sample_20260930_013357_478312_label.nii.gz",
+      "label_full": "sample_20260930_013357_478312_label_full.nii.gz"
+    }
+  },
+  "caption": "Synthetic CT + paired anatomy mask generated with NV-Generate-CT (rflow-ct, 30 steps, 41 s on one RTX PRO 6000)"
+}

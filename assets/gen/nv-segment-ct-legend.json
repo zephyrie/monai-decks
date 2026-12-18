@@ -1,0 +1,1065 @@
+{
+  "model": "NV-Segment-CT (huggingface.co/nvidia/NV-Segment-CT @ afb51518689f71e6abb367ee6301b2cd0225c66a), automatic 'segment everything' mode (117 classes prompted)",
+  "data": "Medical Segmentation Decathlon Task09_Spleen, Task09_Spleen/imagesTr/spleen_53.nii.gz (CC-BY-SA 4.0), https://msd-for-monai.s3-us-west-2.amazonaws.com/Task09_Spleen.tar",
+  "display": "W400/L40 soft-tissue window; labels 55% fill + 1.6 px contour; radiological orientation (patient right on image left; anterior up in axial; head up in coronal/sagittal; anterior on the left in sagittal); isotropic display resampling",
+  "slices_ras": {
+    "axial_k": 108,
+    "coronal_j": 228,
+    "sagittal_i": 256
+  },
+  "pipeline_call_s": [
+    8.85,
+    8.3,
+    8.99
+  ],
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Max-Q Workstation Edition",
+  "labels": [
+    {
+      "id": 1,
+      "name": "liver",
+      "color": "#E8765C",
+      "color_3d": "#B5654A",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "spleen",
+      "color": "#A77BF0",
+      "color_3d": "#8E6BBF",
+      "views": [
+        "coronal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "pancreas",
+      "color": "#FFD23F",
+      "color_3d": "#D8B878",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "right kidney",
+      "color": "#3DD6B0",
+      "color_3d": "#BF8763",
+      "views": [
+        "axial",
+        "coronal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "aorta",
+      "color": "#FF4B5C",
+      "color_3d": "#D64550",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 7,
+      "name": "inferior vena cava",
+      "color": "#3F7FF0",
+      "color_3d": "#3E6FC9",
+      "views": [
+        "axial",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 8,
+      "name": "right adrenal gland",
+      "color": "#FF9F1C",
+      "color_3d": "#D9A441",
+      "views": [
+        "coronal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 9,
+      "name": "left adrenal gland",
+      "color": "#FF9F1C",
+      "color_3d": "#D9A441",
+      "views": [
+        "axial",
+        "coronal",
+        "3d"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "gallbladder",
+      "color": "#8BD346",
+      "color_3d": "#6F9A5C",
+      "views": [
+        "axial",
+        "3d"
+      ]
+    },
+    {
+      "id": 11,
+      "name": "esophagus",
+      "color": "#F28DC0",
+      "views": [
+        "coronal",
+        "sagittal",
+        "cover"
+      ]
+    },
+    {
+      "id": 12,
+      "name": "stomach",
+      "color": "#F07FB0",
+      "color_3d": "#C58A92",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 13,
+      "name": "duodenum",
+      "color": "#F6A04D",
+      "color_3d": "#D4A39B",
+      "views": [
+        "axial",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 14,
+      "name": "left kidney",
+      "color": "#2BB894",
+      "color_3d": "#BF8763",
+      "views": [
+        "axial",
+        "coronal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 15,
+      "name": "bladder",
+      "color": "#8EEBDD",
+      "color_3d": "#D9C68C",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 17,
+      "name": "portal vein and splenic vein",
+      "color": "#7FC4FF",
+      "color_3d": "#6B94D6",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 19,
+      "name": "small bowel",
+      "color": "#EDC98C",
+      "views": [
+        "sagittal"
+      ]
+    },
+    {
+      "id": 28,
+      "name": "left lung upper lobe",
+      "color": "#6FD3E8",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 29,
+      "name": "left lung lower lobe",
+      "color": "#4FB9D6",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 30,
+      "name": "right lung upper lobe",
+      "color": "#8FE0F0",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "right lung middle lobe",
+      "color": "#5CC8C8",
+      "views": [
+        "coronal"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "right lung lower lobe",
+      "color": "#46A9C9",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 33,
+      "name": "vertebrae L5",
+      "color": "#E19250",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 34,
+      "name": "vertebrae L4",
+      "color": "#F7CB76",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 35,
+      "name": "vertebrae L3",
+      "color": "#E29552",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 36,
+      "name": "vertebrae L2",
+      "color": "#F8CD7A",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 37,
+      "name": "vertebrae L1",
+      "color": "#E39854",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 38,
+      "name": "vertebrae T12",
+      "color": "#F8D07E",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "axial",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 39,
+      "name": "vertebrae T11",
+      "color": "#E49B56",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 40,
+      "name": "vertebrae T10",
+      "color": "#F8D282",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 41,
+      "name": "vertebrae T9",
+      "color": "#E59F58",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 42,
+      "name": "vertebrae T8",
+      "color": "#F9D586",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 43,
+      "name": "vertebrae T7",
+      "color": "#E6A25A",
+      "views": [
+        "sagittal"
+      ]
+    },
+    {
+      "id": 58,
+      "name": "left iliac artery",
+      "color": "#FF4B5C",
+      "color_3d": "#D64550",
+      "views": [
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 59,
+      "name": "right iliac artery",
+      "color": "#FF4B5C",
+      "color_3d": "#D64550",
+      "views": [
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 60,
+      "name": "left iliac vena",
+      "color": "#3F7FF0",
+      "color_3d": "#3E6FC9",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d"
+      ]
+    },
+    {
+      "id": 61,
+      "name": "right iliac vena",
+      "color": "#3F7FF0",
+      "color_3d": "#3E6FC9",
+      "views": [
+        "coronal",
+        "3d"
+      ]
+    },
+    {
+      "id": 62,
+      "name": "colon",
+      "color": "#E39A5B",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal",
+        "cover"
+      ]
+    },
+    {
+      "id": 67,
+      "name": "left rib 5",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 68,
+      "name": "left rib 6",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 69,
+      "name": "left rib 7",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 70,
+      "name": "left rib 8",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 71,
+      "name": "left rib 9",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 72,
+      "name": "left rib 10",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 73,
+      "name": "left rib 11",
+      "color": "#E9DDC2",
+      "views": [
+        "axial"
+      ]
+    },
+    {
+      "id": 74,
+      "name": "left rib 12",
+      "color": "#E9DDC2",
+      "views": [
+        "axial"
+      ]
+    },
+    {
+      "id": 79,
+      "name": "right rib 5",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 80,
+      "name": "right rib 6",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 81,
+      "name": "right rib 7",
+      "color": "#E9DDC2",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 82,
+      "name": "right rib 8",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 83,
+      "name": "right rib 9",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 84,
+      "name": "right rib 10",
+      "color": "#E9DDC2",
+      "views": [
+        "axial",
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 85,
+      "name": "right rib 11",
+      "color": "#E9DDC2",
+      "views": [
+        "axial"
+      ]
+    },
+    {
+      "id": 88,
+      "name": "right humerus",
+      "color": "#E2D0AA",
+      "views": [
+        "cover"
+      ]
+    },
+    {
+      "id": 89,
+      "name": "left scapula",
+      "color": "#E2D0AA",
+      "views": [
+        "cover"
+      ]
+    },
+    {
+      "id": 90,
+      "name": "right scapula",
+      "color": "#E2D0AA",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 93,
+      "name": "left femur",
+      "color": "#E2D0AA",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 94,
+      "name": "right femur",
+      "color": "#E2D0AA",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 95,
+      "name": "left hip",
+      "color": "#E2D0AA",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 96,
+      "name": "right hip",
+      "color": "#E2D0AA",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "coronal",
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 97,
+      "name": "sacrum",
+      "color": "#D6BE92",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    },
+    {
+      "id": 100,
+      "name": "left gluteus medius",
+      "color": "#B8667A",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 101,
+      "name": "right gluteus medius",
+      "color": "#B8667A",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 102,
+      "name": "left gluteus minimus",
+      "color": "#B8667A",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 103,
+      "name": "right gluteus minimus",
+      "color": "#B8667A",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 104,
+      "name": "left autochthon",
+      "color": "#A85A78",
+      "views": [
+        "axial",
+        "sagittal"
+      ]
+    },
+    {
+      "id": 105,
+      "name": "right autochthon",
+      "color": "#A85A78",
+      "views": [
+        "axial"
+      ]
+    },
+    {
+      "id": 106,
+      "name": "left iliopsoas",
+      "color": "#C77B8E",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 107,
+      "name": "right iliopsoas",
+      "color": "#C77B8E",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 114,
+      "name": "costal cartilages",
+      "color": "#B9D7DF",
+      "views": [
+        "axial",
+        "coronal",
+        "sagittal"
+      ]
+    },
+    {
+      "id": 115,
+      "name": "heart",
+      "color": "#D63A5A",
+      "views": [
+        "coronal",
+        "sagittal"
+      ]
+    },
+    {
+      "id": 117,
+      "name": "right kidney cyst",
+      "color": "#B2F7EF",
+      "views": [
+        "cover"
+      ]
+    },
+    {
+      "id": 118,
+      "name": "prostate",
+      "color": "#D58CFF",
+      "views": [
+        "coronal",
+        "sagittal",
+        "cover"
+      ]
+    },
+    {
+      "id": 119,
+      "name": "pulmonary vein",
+      "color": "#5EA0F0",
+      "views": [
+        "coronal",
+        "cover"
+      ]
+    },
+    {
+      "id": 121,
+      "name": "spinal cord",
+      "color": "#FFE66D",
+      "views": [
+        "axial",
+        "sagittal"
+      ]
+    },
+    {
+      "id": 122,
+      "name": "sternum",
+      "color": "#EADCBC",
+      "views": [
+        "sagittal"
+      ]
+    },
+    {
+      "id": 127,
+      "name": "vertebrae S1",
+      "color": "#F7C872",
+      "color_3d": "#E6DCC8",
+      "views": [
+        "sagittal",
+        "3d",
+        "cover"
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "name": "liver",
+      "colors": [
+        "#E8765C"
+      ],
+      "ids": [
+        1
+      ]
+    },
+    {
+      "name": "spleen",
+      "colors": [
+        "#A77BF0"
+      ],
+      "ids": [
+        3
+      ]
+    },
+    {
+      "name": "kidneys",
+      "colors": [
+        "#2BB894",
+        "#3DD6B0"
+      ],
+      "ids": [
+        5,
+        14
+      ]
+    },
+    {
+      "name": "pancreas",
+      "colors": [
+        "#FFD23F"
+      ],
+      "ids": [
+        4
+      ]
+    },
+    {
+      "name": "stomach",
+      "colors": [
+        "#F07FB0"
+      ],
+      "ids": [
+        12
+      ]
+    },
+    {
+      "name": "gallbladder",
+      "colors": [
+        "#8BD346"
+      ],
+      "ids": [
+        10
+      ]
+    },
+    {
+      "name": "duodenum",
+      "colors": [
+        "#F6A04D"
+      ],
+      "ids": [
+        13
+      ]
+    },
+    {
+      "name": "small bowel",
+      "colors": [
+        "#EDC98C"
+      ],
+      "ids": [
+        19
+      ]
+    },
+    {
+      "name": "colon",
+      "colors": [
+        "#E39A5B"
+      ],
+      "ids": [
+        62
+      ]
+    },
+    {
+      "name": "aorta & iliac arteries",
+      "colors": [
+        "#FF4B5C"
+      ],
+      "ids": [
+        6,
+        58,
+        59
+      ]
+    },
+    {
+      "name": "inferior vena cava & iliac veins",
+      "colors": [
+        "#3F7FF0"
+      ],
+      "ids": [
+        7,
+        60,
+        61
+      ]
+    },
+    {
+      "name": "portal & splenic vein",
+      "colors": [
+        "#7FC4FF"
+      ],
+      "ids": [
+        17
+      ]
+    },
+    {
+      "name": "adrenal glands",
+      "colors": [
+        "#FF9F1C"
+      ],
+      "ids": [
+        8,
+        9
+      ]
+    },
+    {
+      "name": "bladder",
+      "colors": [
+        "#8EEBDD"
+      ],
+      "ids": [
+        15
+      ]
+    },
+    {
+      "name": "prostate",
+      "colors": [
+        "#D58CFF"
+      ],
+      "ids": [
+        118
+      ]
+    },
+    {
+      "name": "heart",
+      "colors": [
+        "#D63A5A"
+      ],
+      "ids": [
+        115
+      ]
+    },
+    {
+      "name": "lung lobes",
+      "colors": [
+        "#46A9C9",
+        "#4FB9D6",
+        "#5CC8C8",
+        "#6FD3E8",
+        "#8FE0F0"
+      ],
+      "ids": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    {
+      "name": "vertebrae (per level)",
+      "colors": [
+        "#E19250",
+        "#E29552",
+        "#E39854",
+        "#E49B56",
+        "#E59F58",
+        "#E6A25A",
+        "#F7C872",
+        "#F7CB76",
+        "#F8CD7A",
+        "#F8D07E",
+        "#F8D282",
+        "#F9D586"
+      ],
+      "ids": [
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        127
+      ]
+    },
+    {
+      "name": "spinal cord",
+      "colors": [
+        "#FFE66D"
+      ],
+      "ids": [
+        121
+      ]
+    },
+    {
+      "name": "ribs",
+      "colors": [
+        "#E9DDC2"
+      ],
+      "ids": [
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85
+      ]
+    },
+    {
+      "name": "pelvis, sacrum & femurs",
+      "colors": [
+        "#D6BE92",
+        "#E2D0AA"
+      ],
+      "ids": [
+        93,
+        94,
+        95,
+        96,
+        97
+      ]
+    },
+    {
+      "name": "muscles (gluteal, erector spinae, iliopsoas)",
+      "colors": [
+        "#A85A78",
+        "#B8667A",
+        "#C77B8E"
+      ],
+      "ids": [
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107
+      ]
+    }
+  ],
+  "3d_note": "3D view (anterior-oblique, camera -22 deg about the head-foot axis, toward the patient's left) shows only abdominal/pelvic organs, vessels and bones that lie inside the scan: structures clipped by the first/last axial slice (lungs, heart, ribs, costal cartilage, sternum, upper vertebrae, femurs) and classes < 2 mL are left out (aorta and hip bones are kept with a flat cut at the scan edge; detached fragments < 5% of a structure are dropped); muscles and bowel are hidden because they cover the organs. Surfaces: signed distance map, ~1.5-2 mm Gaussian, flying edges + Taubin; muted atlas colours (color_3d), matte Phong + SSAO; translucent body silhouette (HU > -300).",
+  "3d_dropped": {
+    "vertebrae T7": "clipped by the scan's first/last axial slice",
+    "vertebrae T6": "< 2 mL"
+  },
+  "cover": {
+    "coronal_j": 210,
+    "px_per_mm": 2.7557,
+    "anatomy_px": [
+      1166,
+      1290
+    ],
+    "offset_px": [
+      37,
+      135
+    ],
+    "files": [
+      "cover-ct-coronal.png",
+      "cover-ct-coronal-seg.png"
+    ],
+    "display": "same coronal slice and framing; W400/L40, black outside the body (table masked), radiological orientation (patient right on image left, head up), isotropic display resampling; -seg adds 45% fill + 2 px contours in the 2D palette"
+  },
+  "2d_note": "2D overlays show every predicted class; label boundaries get display-only anti-aliasing (~0.9 mm Gaussian on each label indicator before upsampling)"
+}

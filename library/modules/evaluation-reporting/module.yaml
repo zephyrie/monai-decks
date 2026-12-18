@@ -1,0 +1,19 @@
+id: evaluation-reporting
+title: Per-case reporting, uncertainty and a reference baseline
+pages:
+- W10_Divider4
+- W10_PerCase
+- W10_PredictHd
+- W10_EmptyClass
+- W10_Uncertainty
+- W10_RefBaseline
+- W10_RefCases
+- W10_RefWorst
+source: MONAI Core course, week 10 section 4 (pages 30-37), commit 9083afd
+layers:
+- course
+requires:
+- course-w10-support
+verified_against:
+  monai: 1.6.1
+minutes: 12.0

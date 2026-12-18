@@ -1,0 +1,45 @@
+id: networks-losses-metrics
+title: Networks, losses, metrics and the training loop
+pages:
+- W5_Divider1
+- W5_MedNistPage
+- W5_ImageDatasetCode
+- W5_ModulePage
+- W5_SpatialDimsPage
+- W5_PredictParams
+- W5_VolumePage
+- W5_FamiliesPage
+- W5_DefaultsPage
+- W5_Divider2
+- W5_CrossEntropyPage
+- W5_RarePage
+- W5_FocalPage
+- W5_PredictFocal
+- W5_FocalMonaiPage
+- W5_Divider3
+- W5_AccuracyPage
+- W5_SensSpecPage
+- W5_AucPage
+- W5_PostChainPage
+- W5_MetricCode
+- W5_CrossCheckPage
+- W5_PredictBatch
+- W5_MistakesPage
+- W5_Divider4
+- W5_LoopPage
+- W5_AugmentPage
+- W5_SanityPage
+- W5_PredictOverfit
+- W5_OverfitPage
+- W5_AmpCode
+- W5_AmpPage
+- W5_TrainingRunPage
+- W5_CheckpointPage
+source: MONAI Core course, week 5 sections 1-4 (pages 3-36), commit 9083afd
+layers:
+- course
+requires:
+- course-w05-support
+verified_against:
+  monai: 1.6.1
+minutes: 47.6

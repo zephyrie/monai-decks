@@ -1,0 +1,27 @@
+id: imaging-basics
+title: Medical images are measurements; DICOM, NIfTI and the affine
+pages:
+- W1_Divider1
+- W1_PhotoVsScan
+- W1_Modalities
+- W1_VoxelSize
+- W1_Anisotropic
+- W1_CtStored
+- W1_PredictHu
+- W1_HuMeasured
+- W1_MrUnits
+- W1_Divider2
+- W1_DicomSeries
+- W1_DicomTags
+- W1_NiftiFile
+- W1_AffineCode
+- W1_PredictSize
+- W1_RasLps
+source: MONAI Core course, week 1 sections 1-2 (pages 3-18), commit 9083afd
+layers:
+- course
+requires:
+- course-w01-support
+verified_against:
+  monai: 1.6.1
+minutes: 20.8

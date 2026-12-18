@@ -1,0 +1,44 @@
+# 401 · Volume C: a talk of about 40 minutes in four sections (datasets and caching, patient-level splits, the
+# training loop, metrics per class). Each section starts with a divider and can be presented on its own.
+id: monai-401-c
+title: "401 · Volume C: Data and training"
+created: '2026-10-23T21:49:18.652Z'
+level: 401
+length: about 40 minutes
+prerequisites: PyTorch training basics (Volume A) and MONAI transforms (Volume B).
+audience: Developers who load data and train models with MONAI.
+outcome: Choose a dataset class and cache settings, split by patient and save the split, sanity-check a training loop, and compute per-class metrics with MONAI.
+call_to_action: Split your data by patient and save it as a datalist.
+next:
+  links:
+    - {label: Practise on the spleen tutorial, where: "tutorials: 3d_segmentation/spleen_segmentation_3d", note: "Its data has case IDs only, so split by case and say so."}
+    - {label: Speed up loading and training, where: "tutorials: acceleration/fast_model_training_guide.md", note: "Caching, ThreadDataLoader and mixed precision."}
+    - {label: Continue with Volume D, where: "401 · Volume D: 3D segmentation and inference", note: "3D networks and losses, and sliding-window inference."}
+  notes: |
+    If you do one thing after this talk, split your own data once, by patient, save the split as a datalist, and check that no patient is in two lists. To practise first, use the spleen tutorial. Its Decathlon data has case IDs only, so there you split by case and say so. Then run the two sanity checks before you train. For speed, the fast training guide in the tutorials covers caching, ThreadDataLoader and mixed precision. Volume D continues with 3D segmentation and sliding-window inference.
+modules:
+  - volume-covers: [VolCCover]
+  - volume-c: [VolC_DivData]
+  - datasets-caching: [W4_FourDatasets, W4_CacheRule, W4_ThreeEnds, W4_ThreeTraps, W4_Recipe]
+  - volume-c: [VolC_DivSplits]
+  - patient-splits: [W4_Leakage, W4_PredictSlices, W4_Datalists]
+  - volume-c: [VolC_SplitFile]
+  - patient-splits: [W4_Statistics, W4_DataCard]
+  - volume-c: [VolC_DivLoop]
+  - networks-losses-metrics: [W5_LoopPage, W5_FamiliesPage, W5_FocalMonaiPage, W5_SanityPage, W5_AmpCode, W5_CheckpointPage]
+  - volume-c: [VolC_DivMetrics]
+  - networks-losses-metrics: [W5_AccuracyPage, W5_PostChainPage, W5_MetricCode, W5_MistakesPage]
+  - volume-c: [VolC_Sources]
+  - "@next"
+  - get-started: [Closing]
+chapters:
+  VolC_DivData: Datasets and caching
+  VolC_DivSplits: Patient-level splits
+  VolC_DivLoop: The training loop
+  VolC_DivMetrics: Metrics per class
+  VolC_Sources: null
+notes:
+  Closing: |
+    Thank you. MONAI is open source under the Apache 2.0 licence, so use it, read the code, extend it, and contribute back.
+
+    Let's take questions.

@@ -1,0 +1,61 @@
+# 201 · How MONAI works: about an hour on each project's architecture, without the code walkthroughs.
+id: monai-201
+title: "201 · How MONAI works"
+created: '2026-10-23T23:19:32.398Z'
+level: 201
+length: about an hour
+prerequisites: Some deep learning background. Short code snippets, no walkthroughs.
+chapter_numbers: false
+audience: ML engineers, imaging researchers, and teams deciding whether MONAI fits their work.
+outcome: Describe how MONAI Core, Label, Deploy and the NVIDIA Open Models fit together, choose an entry point, and know what to check in MONAI code an agent writes.
+call_to_action: Run the tutorial for your entry point this week.
+cover:
+  eyebrow: Medical Open Network for AI · 201
+  title: How MONAI works.
+  subtitle: The architecture of each project, how they connect, and what to check in code an agent writes with them.
+  tags: [MONAI Core, MONAI Label, NVIDIA Open Models, MONAI Deploy]
+  notes: |
+    Welcome. Over the next hour we'll look at what each MONAI project does, how the projects connect, and what to check when an agent writes MONAI code for you. There are short snippets but no walkthroughs; the 301 workshop covers those.
+
+    Say who you are and how you use MONAI. You're presenting the community's material, so you don't need to speak for the project.
+agenda:
+  title: Seven chapters.
+  rows:
+    - {title: Why MONAI, body: "The problem, the project, and the numbers in 2026"}
+    - {title: The ecosystem, body: "Label, Core, Deploy, and the 2026 status board"}
+    - {title: MONAI Core, body: "The building blocks, and how to review code an agent writes"}
+    - {title: MONAI Label, body: AI-assisted annotation in the viewers clinicians use}
+    - {title: Foundation models, body: "NV-Segment, NV-Generate, NV-Reason, and agent skills"}
+    - {title: MONAI Deploy, body: Turning a trained model into a clinical app}
+    - {title: Community, body: "Governance, working groups, and where to start"}
+  notes: |
+    There are seven chapters. We start with why MONAI exists and how the ecosystem fits together, then go through MONAI Core, including how to check code an agent writes with it. After that, MONAI Label, the foundation models, and MONAI Deploy, and we finish with the community and where to start.
+next:
+  links:
+    - {label: Train models, where: github.com/Project-MONAI/tutorials, note: "monai_101, then 3D spleen segmentation."}
+    - {label: Use a pretrained model, where: huggingface.co/MONAI, note: "Bundles; NVIDIA Open Models are at huggingface.co/nvidia."}
+    - {label: Annotate or deploy, where: monailabel · monai-deploy-app-sdk, note: "Sample apps with 3D Slicer; the App SDK spleen example."}
+    - {label: Join a working group, where: project-monai.github.io, note: Open to anyone.}
+  notes: |
+    Pick the entry point that matches your work and run its tutorial this week: Core if you train models, the Bundles and NVIDIA Open Models if you want a pretrained starting point, MONAI Label or the App SDK if you annotate or deploy.
+
+    When an agent writes the code for you, ask it for the evidence we talked about, and read it yourself.
+modules:
+  - "@cover"
+  - "@agenda"
+  - why-monai: [DividerWhyTour, Instrument, Requirements, Fragmented, NotAHammer, WhatIs, Numbers]
+  - ecosystem
+  - core-overview: [DividerCoreTour, CorePrimitives, Transforms, DataCaching, Networks, LossesMetrics, Bundles, Auto3DSeg, Generative, Federated]
+  - review-ai-code
+  - label-overview: [DividerLabelTour, LabelOverview, LabelUseCases, ViewerGallery, ActiveLearning, WhyLabel]
+  - foundation-models
+  - deploy-overview: [DividerDeployTour, DeployGap, InProduction]
+  - community: [DividerCommunityTour, Governance, WorkingGroups, Institutions]
+  - learning-paths
+  - get-started: [GetStarted]
+  - "@next"
+  - get-started: [Closing]
+  - sources
+notes:
+  DividerFoundation: |
+    Chapter five covers foundation models, the biggest change in MONAI since 2022.

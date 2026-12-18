@@ -1,0 +1,20 @@
+{
+  "read": "2026-10-22",
+  "bundles": 35,
+  "bundle_versions": 523,
+  "spleen_versions": 34,
+  "spleen_first": "0.1.0",
+  "spleen_last": "0.6.1",
+  "vista3d_string_last": "0.5.8",
+  "vista3d_newest": "0.5.11",
+  "examples": [
+    "spleen_ct_segmentation",
+    "wholeBody_ct_segmentation",
+    "brats_mri_segmentation",
+    "prostate_mri_anatomy",
+    "vista3d",
+    "maisi_ct_generative",
+    "pathology_nuclei_classification",
+    "mednist_gan"
+  ]
+}

@@ -1,0 +1,10 @@
+id: course-w09-support
+title: Course week 9 shared helpers
+pages: []
+source: MONAI Core course, week 9 (Audit lab and beyond the fundamentals), commit 9083afd
+layers:
+- course
+support: true
+verified_against:
+  monai: 1.6.1
+minutes: 0.0

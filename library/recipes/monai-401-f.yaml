@@ -1,0 +1,67 @@
+# 401 · Volume F: working with coding agents. A talk of about 45 minutes in seven sections, presented in order.
+id: monai-401-f
+title: "401 · Volume F: Working with coding agents"
+created: '2026-10-24T00:41:21.113Z'
+level: 401
+length: about 45 minutes
+prerequisites: MONAI basics (dictionary transforms, MetaTensors and the affine, Dice). Some experience with a coding agent helps.
+chapter_numbers: false
+audience: Developers who direct coding agents on MONAI work, and the people who review and sign off that work.
+outcome: Write prompt cards and an AGENTS.md an agent can follow, and review and verify the MONAI code it writes with evidence you read yourself.
+call_to_action: Add an AGENTS.md and ask your agent for evidence.
+handouts: the two prompt cards and the example AGENTS.md
+next:
+  links:
+    - {label: Write an instruction file, where: AGENTS.md at the repository root, note: "Your project's rules and the evidence an agent must print."}
+    - {label: Check which file your agent reads, where: agents.md, note: "The open format, and the agents that read it."}
+    - {label: Give agents tools with verifiers, where: project-monai.github.io/skills, note: "Most skills have a verifier. Model licences vary."}
+    - {label: Learn what to check, where: github.com/Project-MONAI/tutorials, note: "Reference pipelines to compare an agent's code with."}
+  notes: |
+    Two things to take away. Give your agents an instruction file that states the project's rules and the evidence they must print. And ask for evidence every time, the shapes, spacing, affine, label values, splits and inference transforms, printed so you can read them yourself.
+modules:
+  - volume-covers: [VolFCover]
+  # 01 Why AI-written code needs review (about 5 minutes)
+  - agent-volume: [AgentDivReview]
+  - review-ai-code: [ReviewWhy, ReviewChecks, ReviewAsk]
+  # 02 Prompt cards and instruction files (about 7 minutes)
+  - agent-volume: [AgentDivPrompts, VolF_PromptCard, VolF_PromptBlanks, VolF_AgentsMd]
+  # 03 Directing an agent (about 9 minutes)
+  - agent-volume: [VolF_DivDirect]
+  - directing-agents: [W5_WorkflowPage]
+  - agent-volume: [VolF_OnePassTask]
+  - directing-agents: [W5_SpecPage, W5_AgentCheckPage, W5_DisclosePage]
+  # 04 Writing the specification (about 5 minutes)
+  - agent-volume: [VolF_DivSpec]
+  - specs-for-agents: [W10_SpecHeadings, W10_OneGrid, W10_AgentBrief]
+  # 05 A systematic audit (about 8 minutes)
+  - agent-volume: [VolF_DivAudit]
+  - audit-saliency: [W9_Ladder, W9_Evidence, W9_PredictExample, W9_WorkedFinding, W9_Calibration]
+  # 06 Verifiers and agent skills (about 6 minutes)
+  - agent-volume: [AgentDivVerifiers]
+  - foundation-models: [Agents]
+  - verifiers: [W9_Verifier, W9_SpecsToo]
+  - evidence-provenance: [W10_Verifier]
+  # 07 Evidence a reviewer can check (about 3 minutes)
+  - agent-volume: [VolF_DivEvidence]
+  - evidence-provenance: [W10_Trailers]
+  - agent-volume: [VolF_Handover, VolF_Sources]
+  - "@next"
+  - get-started: [Closing]
+chapters:
+  AgentDivReview: Why AI-written code needs review
+  AgentDivPrompts: Prompt cards and instruction files
+  VolF_DivDirect: Directing an agent
+  VolF_DivSpec: Writing the specification
+  VolF_DivAudit: A systematic audit
+  AgentDivVerifiers: Verifiers and agent skills
+  VolF_DivEvidence: Evidence a reviewer can check
+  VolF_Sources: null
+notes:
+  Agents: |
+    Medical AI Skills packages agent-callable tools for DICOM utilities, NV-Segment, NV-Generate and NV-Reason-CXR. On December 10, 2026 the catalog at project-monai.github.io/skills listed twelve skills and nine paired verifiers, so most skills have one. Your agent calls a skill, the skill runs the model, a verifier checks the output, and the agent gets back the result with an evidence pack.
+
+    The skills code is Apache 2.0. The NV model weights carry their own licences, and some of them are non-commercial, so check each model card before you use one. The MONAI website also publishes llms.txt and Markdown versions of its pages, so coding agents can read the documentation.
+  W10_Verifier: |
+    Here is that advice applied to a verifier you write for your own outputs. This one comes from the MONAI Core course's prostate reference project and runs three checks on each saved mask, on its grid against the image, its label values and its dtype on disk. The reference label passes all three. The same label, resampled and saved as float32, fails on the grid and the dtype. Its values are still 0, 1 and 2, so a verifier that only checked values would pass it.
+
+    All three checks test the file's form, so this verifier would also pass the mirrored hippocampus mask from the audit section. Where you have reference labels, add a comparison with them.

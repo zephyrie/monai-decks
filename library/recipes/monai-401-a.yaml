@@ -1,0 +1,47 @@
+# 401 · Volume A: PyTorch and medical imaging foundations, adapted from the MONAI Core course (weeks 0-1). A
+# 40-minute talk in five sections; each divider starts a section that can also be shown on its own.
+id: monai-401-a
+title: "401 · Volume A: Foundations"
+created: '2026-10-23T21:49:18.652Z'
+level: 401
+length: about 40 minutes
+prerequisites: Basic Python. No PyTorch or medical imaging background.
+audience: Developers new to PyTorch or to medical images, before the other 401 volumes.
+outcome: Read a PyTorch training step and MONAI loading code, and explain what a voxel, a Hounsfield unit, an affine and an orientation are.
+call_to_action: Load a scan with LoadImage and check its affine.
+next:
+  links:
+    - {label: Load your own scans, where: github.com/Project-MONAI/tutorials, note: "modules: load_medical_images, transforms_metatensor"}
+    - {label: Train a MedNIST classifier, where: github.com/Project-MONAI/tutorials, note: "2d_classification: monai_101, then mednist_tutorial"}
+    - {label: Build a CT pipeline next, where: "401 · Volume B: Transforms", note: Preprocessing and augmentation with MONAI transforms.}
+  notes: |
+    If you do one thing after this talk, load one of your own scans with LoadImage and print its shape, pixdim and affine. Then reorient it to RAS with Orientation and check the affine again. The tutorials repository has notebooks on loading medical images and on MetaTensor, and monai_101 and mednist_tutorial train a MedNIST classifier with MONAI. Volume B builds the preprocessing pipeline on these ideas.
+modules:
+  - volume-covers: [VolACover]
+  - volume-a: [VolA_Div1]
+  - pytorch-essentials: [W0_TensorProps, W0_JpegToBatch, W0_Uint8Wrap]
+  - volume-a: [VolA_Div2]
+  - pytorch-essentials: [W0_Autograd, W0_FiveLines, W0_TinyCnn, W0_EpochLoop]
+  - volume-a: [VolA_Div3]
+  - imaging-basics: [W1_PhotoVsScan, W1_VoxelSize, W1_HuMeasured, W1_MrUnits]
+  - volume-a: [VolA_Div4]
+  - imaging-basics: [W1_AffineCode, W1_RasLps]
+  - loading-metatensor: [W1_Walk1, W1_Walk2, W1_Walk3]
+  - volume-a: [VolA_Div5]
+  - orientation-windows: [W1_TwoTemplates, W1_PredictOrientation, W1_OrientationMoves, W1_FlipFigure]
+  - course-sources-w00
+  - course-sources-w01
+  - "@next"
+  - get-started: [Closing]
+chapters:
+  VolA_Div1: Tensors, dtypes and devices
+  VolA_Div2: One training step
+  VolA_Div3: What a voxel measures
+  VolA_Div4: Where each voxel sits
+  VolA_Div5: Keeping left and right straight
+  W0_Sources: null
+notes:
+  Closing: |
+    Thank you. MONAI and its tutorials are open source, so use them, read the code, extend it, and contribute back.
+
+    Let's take questions.

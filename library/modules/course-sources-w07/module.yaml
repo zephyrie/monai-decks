@@ -1,0 +1,12 @@
+id: course-sources-w07
+title: 'Sources: Inference, post-processing and evaluation'
+pages:
+- W7_Sources
+source: MONAI Core course, week 7 (Inference, post-processing and evaluation), commit 9083afd
+layers:
+- course
+requires:
+- course-w07-support
+verified_against:
+  monai: 1.6.1
+minutes: 0.3

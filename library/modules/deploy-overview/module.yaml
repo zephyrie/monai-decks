@@ -1,0 +1,14 @@
+id: deploy-overview
+title: 'MONAI Deploy: the gap, and production use'
+pages:
+- DividerDeploy
+- DeployGap
+- InProduction
+source: 1.0 workshop deck, v1.0.0 pages 54-55 and 58
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 3.9
+variants:
+- DividerDeployTour

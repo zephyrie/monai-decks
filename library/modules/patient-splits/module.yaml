@@ -1,0 +1,23 @@
+id: patient-splits
+title: Patient-level splits and data cards
+pages:
+- W4_Divider4
+- W4_Leakage
+- W4_PredictSlices
+- W4_NoPatientIds
+- W4_Datalists
+- W4_SplitClasses
+- W4_PredictPartition
+- W4_WriteDown
+- W4_Statistics
+- W4_DataCard
+- W4_Walk1
+- W4_Walk2
+source: MONAI Core course, week 4 section 4 and the pipeline recap (pages 26-37), commit 9083afd
+layers:
+- course
+requires:
+- course-w04-support
+verified_against:
+  monai: 1.6.1
+minutes: 15.6

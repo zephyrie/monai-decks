@@ -1,0 +1,278 @@
+# Which MONAI Core course pages became library modules (tools/import_course.py).
+# Pages are copied from the course repo at a fixed commit; the course is never edited. Course-only pages (cover,
+# objectives, prompt cards, handoff, recap, checkpoints, the agent-setup section) stay in the course.
+course_repo: ../course_design/monai-core-course
+commit: 9083afd
+monai: 1.6.1
+layer_out: kit/course-layer.tsx
+conflict_prefix: Ck
+layer_patches:
+  # Footer chapter label: a deck can relabel it (recipe `chapters`, DECK_CHAPTERS from tools/assemble.py).
+  - find: "const CkFooter = ({ week, chapter, onDark = false }: { week: number; chapter?: string; onDark?: boolean }) => {\n  const { current, total } = useSlidePageNumber();\n"
+    replace: "const CkFooter = ({ week, chapter: pageChapter, onDark = false }: { week: number; chapter?: string; onDark?: boolean }) => {\n  const { current, total } = useSlidePageNumber();\n  const chapter = DECK_CHAPTERS[current - 1] ?? pageChapter;\n"
+  # Footer: the library has no weeks, so show the network name like the workshop footer does.
+  - find: "        {COURSE.name} · Week {week}\n"
+    replace: "        Medical Open Network for AI\n"
+  # Section dividers: drop "Week N · Section n of m"; volumes mix sections from several weeks.
+  - find: "          Week {week} · Section {n}\n          {total ? ` of ${total}` : ''}\n"
+    replace: "          MONAI deep dive\n"
+  # Footer chapter label: the section title alone.
+  - find: "chapter: `Section ${n} · ${title}` })"
+    replace: "chapter: title })"
+  # Section dividers number themselves in deck order (a volume mixes several weeks' "Section 1"s).
+  # tools/assemble.py writes SECTION_PAGES, the page numbers of a deck's course section dividers.
+  - find: "const sectionChrome = (week: number, n: number, title: string): Chrome => ({ week, chapter: title });\n"
+    replace: |
+      const sectionChrome = (week: number, n: number, title: string): Chrome => ({ week, chapter: title });
+
+      /** Library: a course section divider's number in this deck (from SECTION_PAGES), or its course number. */
+      const useSectionNo = (n: number) => {
+        const { current } = useSlidePageNumber();
+        const i = SECTION_PAGES.indexOf(current);
+        return i >= 0 ? i + 1 : n;
+      };
+  - find: "            letterSpacing: '-0.03em',\n          }}\n        >\n          {pad2(n)}\n"
+    replace: "            letterSpacing: '-0.03em',\n          }}\n        >\n          {pad2(useSectionNo(n))}\n"
+# Code panels in course pages name the week's notebook; outside the course, name the course week instead.
+notebook_label: "MONAI Core course · week {week}"
+# Edits made after the import (the unslop language pass), re-applied on every import.
+edits_patch: library/imports/course-9083afd-edits.patch
+weeks:
+  - week: 0
+    prefix: W0_
+    title: PyTorch essentials for MONAI
+    deck: slides/monai-core-00-pytorch-essentials
+    sources_module: course-sources-w00
+    modules:
+      - id: pytorch-essentials
+        title: PyTorch essentials for MONAI
+        source: MONAI Core course, week 0 sections 2-5 (pages 11-41), commit 9083afd
+        minutes_per_page: 1.5
+        pages: [Divider2, TensorProps, ChannelsFirst, PredictUint8, Uint8Wrap, Broadcasting, PredictBroadcast, Devices,
+                JpegToBatch, Divider3, Autograd, PredictAccumulate, FiveLines, TinyCnn, CrossEntropy, PredictInitLoss,
+                TrainEval, Divider4, DatasetCode, LoaderPage, PredictBatches, Workers, LookAtImages, SplitPatient,
+                Divider5, EpochLoop, Curves, PerClass, PredictEval, SaveAudit, CarriesOver]
+      - id: prompt-card-given
+        title: "Prompt card: given"
+        source: MONAI Core course, week 0 prompt card (page 42), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [PromptCardPage]
+  - week: 1
+    prefix: W1_
+    title: Medical imaging data and MONAI foundations
+    deck: slides/monai-core-01-medical-imaging-data
+    sources_module: course-sources-w01
+    patches:
+      # The Audit.side exercise page stays in the course.
+      - find: "    items={['Axis codes', 'Orientation', 'Radiological view', 'Audit.side']}\n"
+        replace: "    items={['Axis codes', 'Orientation', 'Radiological view']}\n"
+    modules:
+      - id: imaging-basics
+        title: "Medical images are measurements; DICOM, NIfTI and the affine"
+        source: MONAI Core course, week 1 sections 1-2 (pages 3-18), commit 9083afd
+        minutes_per_page: 1.3
+        pages: [Divider1, PhotoVsScan, Modalities, VoxelSize, Anisotropic, CtStored, PredictHu, HuMeasured, MrUnits,
+                Divider2, DicomSeries, DicomTags, NiftiFile, AffineCode, PredictSize, RasLps]
+      - id: loading-metatensor
+        title: LoadImage, readers and MetaTensor
+        source: MONAI Core course, week 1 section 3 (pages 19-27), commit 9083afd
+        minutes_per_page: 1.5
+        pages: [Divider3, Ecosystem, LoadImageReaders, Walk1, Walk2, Walk3, PredictDicomAffine, DicomRoundTrip, OneSeries]
+      - id: orientation-windows
+        title: Orientation and intensity windows
+        source: MONAI Core course, week 1 sections 4-5 (pages 28-41, without the audit exercise), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider4, AxisCodes, TwoTemplates, PredictOrientation, OrientationMoves, DisplayViews, FlipFigure,
+                Divider5, WindowsConcept, FourWindows, PredictWindow, ThreePlanes, QuickLook]
+  - week: 2
+    prefix: W2_
+    title: Transforms I, preprocessing pipelines
+    deck: slides/monai-core-02-preprocessing-transforms
+    sources_module: course-sources-w02
+    modules:
+      - id: transforms-fundamentals
+        title: Why preprocess; array and dictionary transforms
+        source: MONAI Core course, week 2 sections 1-2 (pages 3-15), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, SpacingSpread, PredictSlices, KernelVoxels, ThinThick, IntensityUnits, ThreeThings, Divider2,
+                PredictToy, BlendOrCopy, ArrayPipelines, DictFlow, DictCode]
+      - id: preprocessing-pipeline
+        title: Spacing, intensity, foreground, inverses and lazy mode
+        source: MONAI Core course, week 2 sections 3-5 (pages 16-36), commit 9083afd
+        minutes_per_page: 1.5
+        pages: [Divider3, OrientationPair, ReadWarning, PredictShape, SpacingAudit, PadOrCrop, PredictCrop, CentralCrop,
+                Divider4, CtWindow, HistWindow, CropFg, PredictNonzero, MrZscore, CtPipeline, Divider5, MetaHistory,
+                InverseFlow, PredictLazy, LazyFuse, LazyBug]
+  - week: 3
+    prefix: W3_
+    title: Transforms II, augmentation and patch sampling
+    deck: slides/monai-core-03-augmentation-sampling
+    sources_module: course-sources-w03
+    patches:
+      # The spec-contract and look-ahead pages stay in the course.
+      - find: "    items={['MapTransform', 'RandomizableTransform', 'randomize', 'self.R', 'A spec']}\n"
+        replace: "    items={['MapTransform', 'RandomizableTransform', 'randomize', 'self.R']}\n"
+    modules:
+      - id: augmentation-sampling
+        title: Augmentation, randomness and patch sampling
+        source: MONAI Core course, week 3 sections 1-4 (pages 3-31), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, SmallData, TwoRules, Families, PredictToy, ToyResult, SpleenCase, Divider2, SpatialTable, Units,
+                PredictPadding, PaddingFigure, Elastic, IntensityTable, IntensityFigure, VisualQA, Divider3,
+                WhereRandomness, PredictSeeding, SeedFirst, Divider4, WhyPatches, Samplers, PredictPosNeg, SpleenStats,
+                PredictRatios, HippoClasses, ListsCompose, CropFirst]
+      - id: custom-transforms
+        title: Writing your own transform
+        source: MONAI Core course, week 3 section 5 (pages 32-35), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [Divider5, Anatomy, CheckIt, PredictGlobal]
+  - week: 4
+    prefix: W4_
+    title: Datasets, caching and patient-level splits
+    deck: slides/monai-core-04-datasets-caching
+    sources_module: course-sources-w04
+    modules:
+      - id: datasets-caching
+        title: Datasets, caching, batches and throughput
+        source: MONAI Core course, week 4 sections 1-3 (pages 3-25, without the exercise chart), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, FourDatasets, CacheRule, PredictCached, ThreeEnds, CacheCost, PredictPersistent, ThreeTraps,
+                Recipe, SmartCache, Divider2, LoaderAdds, PredictBatch, DifferentSizes, PaddingOrigin, Decollate, Divider3,
+                Measure, PredictWorkers, WorkersAreProcesses, ThreadLoader, ChooseClass]
+      - id: patient-splits
+        title: Patient-level splits and data cards
+        source: MONAI Core course, week 4 section 4 and the pipeline recap (pages 26-37), commit 9083afd
+        minutes_per_page: 1.3
+        pages: [Divider4, Leakage, PredictSlices, NoPatientIds, Datalists, SplitClasses, PredictPartition, WriteDown,
+                Statistics, DataCard, Walk1, Walk2]
+  - week: 5
+    prefix: W5_
+    title: Networks, losses and metrics, 2D classification
+    deck: slides/monai-core-05-classification-2d
+    sources_module: course-sources-w05
+    modules:
+      - id: networks-losses-metrics
+        title: Networks, losses, metrics and the training loop
+        source: MONAI Core course, week 5 sections 1-4 (pages 3-36), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, MedNistPage, ImageDatasetCode, ModulePage, SpatialDimsPage, PredictParams, VolumePage,
+                FamiliesPage, DefaultsPage, Divider2, CrossEntropyPage, RarePage, FocalPage, PredictFocal, FocalMonaiPage,
+                Divider3, AccuracyPage, SensSpecPage, AucPage, PostChainPage, MetricCode, CrossCheckPage, PredictBatch,
+                MistakesPage, Divider4, LoopPage, AugmentPage, SanityPage, PredictOverfit, OverfitPage, AmpCode, AmpPage,
+                TrainingRunPage, CheckpointPage]
+      - id: directing-agents
+        title: Directing a coding agent
+        source: MONAI Core course, week 5 section 5 (pages 37-41), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [Divider5, WorkflowPage, SpecPage, AgentCheckPage, DisclosePage]
+      - id: prompt-card-complete
+        title: "Prompt card: complete it"
+        source: MONAI Core course, week 5 prompt card (page 42), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [PromptCardPage]
+  - week: 6
+    prefix: W6_
+    title: 3D segmentation, architectures and training
+    deck: slides/monai-core-06-segmentation-3d
+    sources_module: course-sources-w06
+    modules:
+      - id: segmentation-3d
+        title: "3D segmentation: architectures, Dice losses, GPU memory"
+        source: MONAI Core course, week 6 sections 1-5 (pages 3-39), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, OneAnswerPerVoxel, PredictOneHot, EncoderDecoder, HooksCode, ImbalancePage, Divider2, FourNets,
+                UNetCards, ResSwinCards, AtAGlance, PredictSizes, Divider3, DicePicture, SoftDice, LossFamily, ThreeArgs,
+                KnownAnswers, PredictBackground, Divider4, WholeCT, MemoryParts, SpleenPatch, AmpTable, PredictMemory,
+                MemoryChart, OomCode, Divider5, Recipe, SplitPage, PredictInitLoss, Walk1, Walk2, Walk3, CurvesPage,
+                PredictionPage, SavePage]
+  - week: 7
+    prefix: W7_
+    title: Inference, post-processing and evaluation
+    deck: slides/monai-core-07-inference-evaluation
+    sources_module: course-sources-w07
+    modules:
+      - id: inference-evaluation
+        title: Sliding window, TTA, inversion, post-processing and metrics
+        source: MONAI Core course, week 7 sections 1-5 (pages 3-41), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, PatchesVolume, Tiling, PredictWindows, PredictSmall, SweepTable, Seams, InfererCode,
+                InstanceNorm, Divider2, TtaPicture, TtaCode, PredictFlips, TtaTable, Spread, Divider3, TwoGrids,
+                PredictShapes, Chain1, Chain2, Chain3, InvertdReads, InvertFigure, SaveDefaults, CheckFile, Divider4,
+                ErrorsHaveShapes, KlccGrid, InPlace, SmallObjects, RealCounts, Divider5, MetricsTable, Boundaries,
+                ToyMetrics, SpacingPage, Defaults, PredictEmpty, WorstCases]
+  - week: 8
+    prefix: W8_
+    title: Workflows, engines, Bundles and the Model Zoo
+    deck: slides/monai-core-08-workflows-bundles
+    sources_module: course-sources-w08
+    patches:
+      # The instruction-file lab (pages 39-41) stays in the course, so the section is about fine-tuning only.
+      - find: "  'Fine-tuning a bundle and instruction files as specs',\n"
+        replace: "  'Fine-tuning a bundle',\n"
+      - find: "    sub=\"Override a bundle's config to fine-tune it; write an instruction file and audit what it changes.\"\n    items={['Overrides', 'Baseline', 'Handler order', 'Measured cost', 'Packaging', 'AGENTS.md', 'A/B lab']}\n"
+        replace: "    sub=\"Override a bundle's config to fine-tune it, measure what it costs, and package the result.\"\n    items={['Overrides', 'Handler order', 'Measured cost', 'Packaging']}\n"
+    modules:
+      - id: workflows-bundles
+        title: Engines, handlers, Bundles, the Model Zoo and fine-tuning
+        source: MONAI Core course, week 8 sections 1-4 (pages 3-38, without the instruction-file lab), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, FourJobs, EventsPage, TrainerCode, PredictOutput, FromEngine, HandlerTable, PredictSaver,
+                Defaults, Curves, KnownAnswers, Week6Eval, Divider2, BundleLayout, MetadataPage, SyntaxTable, RefsMacros,
+                PredictMerge, SplitRule, ConfigsAreCode, Divider3, ZooToday, SourcesTable, PredictVersion, PinCode,
+                VerifyPage, LoadTwoWays, RunEval, SpleenResult, Cautions, Divider4, Overrides, HandlerOrder, PredictFit,
+                Measured, Packaging]
+      - id: instruction-files
+        title: Instruction files for agents
+        source: MONAI Core course, week 8 section 4 (pages 39 and 41), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [InstructionFiles, DiffAudit]
+      - id: prompt-card-yours
+        title: "Prompt card: yours"
+        source: MONAI Core course, week 8 prompt card (page 42), commit 9083afd
+        minutes_per_page: 2.0
+        pages: [PromptCardPage]
+  - week: 9
+    prefix: W9_
+    title: Audit lab and beyond the fundamentals
+    deck: slides/monai-core-09-audit-and-beyond
+    sources_module: course-sources-w09
+    modules:
+      - id: audit-saliency
+        title: Systematic audit and saliency maps
+        source: MONAI Core course, week 9 sections 1 and 3 (pages 3-10, 16-27), commit 9083afd
+        minutes_per_page: 1.4
+        pages: [Divider1, Silent, Ladder, Invariants, Evidence, PredictExample, WorkedFinding, Calibration, Divider3,
+                WhatSaliency, GradCamPage, OcclusionPage, Defaults, PredictNormalizer, ToyPage, Resolution, Methods,
+                Randomization, Shortcuts, Intervention]
+      - id: verifiers
+        title: Verifiers for agent output
+        source: MONAI Core course, week 9 section 4 (pages 35-37), commit 9083afd
+        minutes_per_page: 1.8
+        pages: [Verifier, PredictSpleen, SpecsToo]
+  - week: 10
+    prefix: W10_
+    title: Capstone, evaluation and reporting
+    deck: slides/monai-core-10-capstone
+    sources_module: course-sources-w10
+    patches:
+      # The oral defense pages (38-40) stay in the course.
+      - find: "  'Evaluation, reporting and the oral defense',\n"
+        replace: "  'Evaluation and reporting',\n"
+      - find: "    sub=\"A result is a distribution with its evidence; then you defend it.\"\n    items={['Per case and class', 'mm, not voxels', 'NaN, counted', 'Five test cases', 'Worked example', 'The defense']}\n"
+        replace: "    sub=\"A result is a distribution with its evidence.\"\n    items={['Per case and class', 'mm, not voxels', 'NaN, counted', 'Five test cases', 'Worked example']}\n"
+    modules:
+      - id: evaluation-reporting
+        title: Per-case reporting, uncertainty and a reference baseline
+        source: MONAI Core course, week 10 section 4 (pages 30-37), commit 9083afd
+        minutes_per_page: 1.5
+        pages: [Divider4, PerCase, PredictHd, EmptyClass, Uncertainty, RefBaseline, RefCases, RefWorst]
+      - id: specs-for-agents
+        title: Specifications as agent briefs
+        source: MONAI Core course, week 10 section 2 (pages 16-23, selected), commit 9083afd
+        minutes_per_page: 1.8
+        pages: [Divider2, SpecHeadings, ChecksFirst, Decisions, OneGrid, AgentBrief]
+      - id: evidence-provenance
+        title: Evidence, data cards and provenance
+        source: MONAI Core course, week 10 section 3 (pages 24-29), commit 9083afd
+        minutes_per_page: 1.6
+        pages: [Divider3, Evidence, Verifier, DataCard, Trailers, Honest]

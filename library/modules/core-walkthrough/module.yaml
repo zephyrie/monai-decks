@@ -1,0 +1,16 @@
+id: core-walkthrough
+title: 'Core walkthrough: train a 3D spleen segmenter'
+pages:
+- WalkCoreIntro
+- WalkCore1
+- WalkCore2
+- WalkCore3
+- WalkCore4
+- WalkCore5
+- WalkCore6
+source: 1.0 workshop deck, v1.0.0 pages 28-34
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 17.5

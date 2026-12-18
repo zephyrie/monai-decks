@@ -1,0 +1,15 @@
+id: label-walkthrough
+title: Label walkthrough in 3D Slicer
+pages:
+- WalkLabelIntro
+- WalkLabel1
+- WalkLabel2
+- WalkLabel3
+- WalkLabel4
+- QuoteCooper
+source: 1.0 workshop deck, v1.0.0 pages 41-46
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 13.2

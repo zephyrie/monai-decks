@@ -1,0 +1,16 @@
+id: foundation-models
+title: 'NVIDIA Open Models: Segment, Generate, Reason, licences'
+pages:
+- DividerFoundation
+- Lineage
+- Segment
+- Generate
+- Reason
+- Agents
+- Licences
+source: 1.0 workshop deck, v1.0.0 pages 47-53
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 9.8

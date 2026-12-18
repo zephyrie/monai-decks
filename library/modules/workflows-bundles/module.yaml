@@ -1,0 +1,47 @@
+id: workflows-bundles
+title: Engines, handlers, Bundles, the Model Zoo and fine-tuning
+pages:
+- W8_Divider1
+- W8_FourJobs
+- W8_EventsPage
+- W8_TrainerCode
+- W8_PredictOutput
+- W8_FromEngine
+- W8_HandlerTable
+- W8_PredictSaver
+- W8_Defaults
+- W8_Curves
+- W8_KnownAnswers
+- W8_Week6Eval
+- W8_Divider2
+- W8_BundleLayout
+- W8_MetadataPage
+- W8_SyntaxTable
+- W8_RefsMacros
+- W8_PredictMerge
+- W8_SplitRule
+- W8_ConfigsAreCode
+- W8_Divider3
+- W8_ZooToday
+- W8_SourcesTable
+- W8_PredictVersion
+- W8_PinCode
+- W8_VerifyPage
+- W8_LoadTwoWays
+- W8_RunEval
+- W8_SpleenResult
+- W8_Cautions
+- W8_Divider4
+- W8_Overrides
+- W8_HandlerOrder
+- W8_PredictFit
+- W8_Measured
+- W8_Packaging
+source: MONAI Core course, week 8 sections 1-4 (pages 3-38, without the instruction-file lab), commit 9083afd
+layers:
+- course
+requires:
+- course-w08-support
+verified_against:
+  monai: 1.6.1
+minutes: 50.4

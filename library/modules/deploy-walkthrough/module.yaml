@@ -1,0 +1,11 @@
+id: deploy-walkthrough
+title: 'Deploy walkthrough: App SDK and MAP'
+pages:
+- WalkDeploy1
+- WalkDeploy2
+source: 1.0 workshop deck, v1.0.0 pages 56-57
+verified_against:
+  monai: 1.6.1
+  monailabel: 0.8.5
+  monai-deploy-app-sdk: 4.0.0
+minutes: 5.0

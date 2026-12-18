@@ -1,0 +1,24 @@
+id: transforms-fundamentals
+title: Why preprocess; array and dictionary transforms
+pages:
+- W2_Divider1
+- W2_SpacingSpread
+- W2_PredictSlices
+- W2_KernelVoxels
+- W2_ThinThick
+- W2_IntensityUnits
+- W2_ThreeThings
+- W2_Divider2
+- W2_PredictToy
+- W2_BlendOrCopy
+- W2_ArrayPipelines
+- W2_DictFlow
+- W2_DictCode
+source: MONAI Core course, week 2 sections 1-2 (pages 3-15), commit 9083afd
+layers:
+- course
+requires:
+- course-w02-support
+verified_against:
+  monai: 1.6.1
+minutes: 18.2
